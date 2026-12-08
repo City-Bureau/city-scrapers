@@ -137,13 +137,12 @@ class IlRegionalTransitSpider(CityScrapersSpider):
             ).get()
             start_time = event.css(".text-xl.text-nitaactiveblue-500.mb-4::text").get()
             location_strings = event.css("p.text-white.text-sm.mb-4::text").getall()
-            links = []
 
             item = {
                 "title": title,
                 "start_time": self._parse_start(start_time),
                 "location": self._parse_location(location_strings),
-                "links": links,
+                "links": self._parse_links(event),
             }
             meetings.append(item)
         return meetings
