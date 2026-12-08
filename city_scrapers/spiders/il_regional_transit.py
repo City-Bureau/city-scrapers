@@ -16,8 +16,8 @@ class IlRegionalTransitSpider(CityScrapersSpider):
     name = "il_regional_transit"
     agency = "Regional Transportation Authority"
     timezone = "America/Chicago"
-    all_meetings_url = "https://www.rtachicago.org/about-rta/boards-and-committees/meeting-materials?year={year}"  # noqa
-    upcoming_meetings_url = "https://www.rtachicago.org/about-rta/boards-and-committees/meeting-materials"  # noqa
+    all_meetings_url = "https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials?year={year}"  # noqa
+    upcoming_meetings_url = "https://nita.illinois.gov/about-nita/boards-and-committees/meeting-materials"  # noqa
 
     _location = {
         "name": "RTA Headquarters",
@@ -55,7 +55,7 @@ class IlRegionalTransitSpider(CityScrapersSpider):
 
     def _get_all_meetings(self, response):
         upcoming_section = response.css(
-            ".bg-rtadarkgray-500.w-full.grid.grid-cols-1.p-8.mb-12.border-t-4.border-rtayellow-500"  # noqa
+            ".bg-nitadarkblue-500.w-full.grid.grid-cols-1.p-8.mb-12.border-t-4.border-nitalinkblue-500"  # noqa
         )
 
         yield from self.get_upcoming_meetings(upcoming_section)
@@ -99,7 +99,7 @@ class IlRegionalTransitSpider(CityScrapersSpider):
             ".grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-3.gap-8.my-6"
         )
         archived_data = meetings.css(
-            ".bg-rtadarkgray-500.border-t-4.border-rtayellow-500.p-6"
+            ".bg-nitadarkblue-500.border-t-4.border-nitaactiveblue-500.p-6"
         )
 
         archived_meetings = self._parse_archived_meetings(archived_data)
@@ -135,7 +135,7 @@ class IlRegionalTransitSpider(CityScrapersSpider):
             title = event.css(
                 ".font-heading.text-xl.md\\:text-2xl.text-white.mb-2::text"
             ).get()
-            start_time = event.css(".text-xl.text-rtayellow-500.mb-4::text").get()
+            start_time = event.css(".text-xl.text-nitaactiveblue-500.mb-4::text").get()
             location_strings = event.css("p.text-white.text-sm.mb-4::text").getall()
             links = []
 
@@ -151,16 +151,17 @@ class IlRegionalTransitSpider(CityScrapersSpider):
     def _parse_archived_meetings(self, archived_data):
         meetings = []
         for event in archived_data:
-            title = event.css(".text-base.text-rtayellow-500.mb-4::text").get()
-            start_time = event.css(".text-lg.text-white.mb-4::text").get()
+            title = event.css(".text-base.text-nitaactiveblue-500.mb-4::text").get()
+            date_str = event.css(".text-lg.text-white.mb-4::text").get()
+
+            if title == "Board Meeting":
+                start = dateparser(f"{date_str} {self._start_time}")  # 9:00 AM
+            else:
+                start = dateparser(date_str)  # date only, time unknown (00:00)
 
             item = {
                 "title": title,
-                "start_time": dateparser(
-                    f"{start_time} {self._start_time}"
-                    if title == "Board Meeting"
-                    else start_time
-                ),
+                "start_time": start,
                 "location": self._location,
                 "links": self._parse_links(event),
             }
