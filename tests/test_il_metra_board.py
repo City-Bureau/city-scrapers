@@ -12,6 +12,7 @@ from city_scrapers_core.constants import (
 )
 from city_scrapers_core.utils import file_response
 from freezegun import freeze_time
+from scrapy.http import HtmlResponse
 from scrapy.settings import Settings
 
 from city_scrapers.spiders.il_metra_board import IlMetraBoardSpider
@@ -123,3 +124,29 @@ def test_all_day(item):
 @pytest.mark.parametrize("item", parsed_items)
 def test_end(item):
     assert item["end"] is None
+
+
+def test_skips_unparseable_date():
+    # A row with an unparseable date is skipped, and later rows still parse
+    body = """
+    <table class="listingTable">
+      <tr class="listingRow">
+        <td headers="Name">Board Meeting</td>
+        <td headers="Date Board"><span class="visuallyHidden">Date, </span>TBD</td>
+      </tr>
+      <tr class="listingRow">
+        <td headers="Name">Board Meeting</td>
+        <td headers="Date Board">
+          <span class="visuallyHidden">Date, </span>Dec 16, 2026 - 09:00 AM
+        </td>
+      </tr>
+    </table>
+    """
+    response = HtmlResponse(
+        url="https://metrarr.granicus.com/ViewPublisher.php?view_id=5",
+        body=body,
+        encoding="utf-8",
+    )
+    with freeze_time("2026-12-10"):
+        items = list(spider.parse(response))
+    assert [item["start"] for item in items] == [datetime(2026, 12, 16, 9, 0)]
