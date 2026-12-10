@@ -36,9 +36,11 @@ class ChiBuildingsSpider(CityScrapersSpider):
         Parse meetings from the iCal feed, then request each event page for its
         location and documents.
         """
-        today = datetime.now()
-        min_start = today - timedelta(days=self.lookback_days)
-        max_start = today + timedelta(days=self.lookahead_days)
+        # Compare calendar days, like the old request's date-only bounds, so the
+        # whole first and last day of the window count
+        today = datetime.now().date()
+        min_date = today - timedelta(days=self.lookback_days)
+        max_date = today + timedelta(days=self.lookahead_days)
 
         cal = Calendar.from_ical(response.text)
         for event in cal.walk("VEVENT"):
@@ -46,7 +48,7 @@ class ChiBuildingsSpider(CityScrapersSpider):
             if category is None:
                 continue
             start = self._parse_dt(event.decoded("DTSTART"))
-            if start is None or not (min_start <= start <= max_start):
+            if start is None or not (min_date <= start.date() <= max_date):
                 continue
             end = self._parse_dt(event.decoded("DTEND")) if "DTEND" in event else None
             if end is not None and (end <= start or end.date() != start.date()):

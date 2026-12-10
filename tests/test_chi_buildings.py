@@ -127,3 +127,11 @@ def test_links(parsed_event):
             "href": "https://pbcchicago.com/wp-content/uploads/2026/11/A4a.-RP_PBC_November2026ProposedAmendmentReportDRAFT_20261102.pdf",  # noqa
         },
     ]
+
+
+def test_window_includes_whole_first_day():
+    # 2026-11-04 is the first day of the 60-day lookback from 2027-01-03. Its 13:00
+    # meeting is earlier in the day than the crawl, but is still in the window.
+    with freeze_time("2027-01-03 14:00"):
+        items = [req.meta["meeting"] for req in spider.parse(test_ics_response)]
+    assert datetime(2026, 11, 4, 13, 0) in [item["start"] for item in items]
