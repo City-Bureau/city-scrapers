@@ -2,7 +2,14 @@ from datetime import datetime
 from os.path import dirname, join
 
 import pytest
-from city_scrapers_core.constants import BOARD, TENTATIVE
+from city_scrapers_core.constants import (
+    ADVISORY_COMMITTEE,
+    BOARD,
+    COMMITTEE,
+    NOT_CLASSIFIED,
+    PASSED,
+    TENTATIVE,
+)
 from city_scrapers_core.utils import file_response
 from freezegun import freeze_time
 from scrapy.settings import Settings
@@ -16,7 +23,7 @@ test_response = file_response(
 spider = IlMetraBoardSpider()
 spider.settings = Settings(values={"CITY_SCRAPERS_ARCHIVE": False})
 
-freezer = freeze_time("2018-01-01")
+freezer = freeze_time("2026-12-10")
 freezer.start()
 
 parsed_items = [item for item in spider.parse(test_response)]
@@ -24,16 +31,33 @@ parsed_items = [item for item in spider.parse(test_response)]
 freezer.stop()
 
 
+def test_count():
+    assert len(parsed_items) == 27
+
+
 def test_title():
-    assert parsed_items[0]["title"] == "Metra February 2018 Board Meeting"
+    # Cells now start with a screen-reader-only <span class="visuallyHidden">
+    # label, which must not end up in (or blank out) the title
+    assert parsed_items[0]["title"] == (
+        "Board Meetings: NIRCRC at 9:00 AM l CRD at 9:10 AM"
+    )
+    assert parsed_items[2]["title"] == (
+        "Metra Board, Committee on Finance and Budget Meeting"
+    )
 
 
 def test_classification():
     assert parsed_items[0]["classification"] == BOARD
+    assert parsed_items[1]["classification"] == NOT_CLASSIFIED
+    assert parsed_items[2]["classification"] == COMMITTEE
+    assert parsed_items[-1]["classification"] == ADVISORY_COMMITTEE
+    crd = [item for item in parsed_items if item["title"] == "CRD Board Meeting"]
+    assert crd and all(item["classification"] == BOARD for item in crd)
 
 
 def test_start():
-    assert parsed_items[0]["start"] == datetime(2018, 2, 21, 10, 30)
+    assert parsed_items[0]["start"] == datetime(2026, 12, 16, 9, 0)
+    assert parsed_items[2]["start"] == datetime(2026, 2, 19, 6, 30)
 
 
 def test_location():
@@ -49,34 +73,37 @@ def test_sources():
 
 def test_id():
     assert parsed_items[0]["id"] == (
-        "il_metra_board/201802211030/x/metra_february_2018_board_meeting"
+        "il_metra_board/202612160900/x/"
+        "board_meetings_nircrc_at_9_00_am_l_crd_at_9_10_am"
     )
 
 
 def test_status():
     assert parsed_items[0]["status"] == TENTATIVE
+    assert parsed_items[2]["status"] == PASSED
 
 
 def test_links():
     assert parsed_items[0]["links"] == []
-    assert parsed_items[12]["links"] == [
+    assert parsed_items[2]["links"] == [
         {
             "href": (
-                "http://metrarr.granicus.com/AgendaViewer.php" "?view_id=5&clip_id=276"
+                "https://metrarr.granicus.com/AgendaViewer.php"
+                "?view_id=5&clip_id=1339"
             ),
             "title": "Agenda",
         },
         {
             "href": (
-                "http://metrarr.granicus.com/MinutesViewer.php"
-                "?view_id=5&clip_id=276&doc_id="
-                "67620acc-fc9b-11e7-8dcb-00505691de41"
+                "https://metrarr.granicus.com/MinutesViewer.php"
+                "?view_id=5&clip_id=1339&doc_id="
+                "15206034-246c-11f1-bb28-005056a89546"
             ),
             "title": "Minutes",
         },
         {
             "href": (
-                "http://metrarr.granicus.com/MediaPlayer.php" "?view_id=5&clip_id=276"
+                "https://metrarr.granicus.com/MediaPlayer.php" "?view_id=5&clip_id=1339"
             ),
             "title": "Video",
         },
