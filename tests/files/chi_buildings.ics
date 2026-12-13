@@ -1,0 +1,1357 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PBC Chicago//NONSGML Events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:PBC Chicago - Events
+X-ORIGINAL-URL:https://pbcchicago.com/events/event/
+X-WR-CALDESC:PBC Chicago - Events
+BEGIN:VEVENT
+UID:20260920T0643Z-1789886633.67-EO-123483-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20251118T200834Z
+LAST-MODIFIED:20260910T203020Z
+DTSTART;TZID=America/Chicago:20260806T130000
+DTEND;TZID=America/Chicago:20260806T140000
+SUMMARY: PBC Administrative Operations Committee
+DESCRIPTION: Agenda Minutes
+X-ALT-DESC;FMTTYPE=text/html: <p><a href="https://pbcchicago.com/wp-content
+ /uploads/2026/08/MA_PBC_MPW_AOagenda20260806.pdf">Agenda</a></p><p><a href=
+ "https://pbcchicago.com/wp-content/uploads/2026/09/A1.-MM_PBC_MPW_AOMINUTES
+ _20260806.pdf">Minutes</a></p>
+CATEGORIES:Administrative Operations Committee Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-administrative-operat
+ ions-committee-43/
+END:VEVENT
+BEGIN:VEVENT
+UID:20260920T0643Z-1789886633.68-EO-123412-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20251023T133845Z
+LAST-MODIFIED:20260909T194256Z
+DTSTART;TZID=America/Chicago:20260811T143000
+DTEND;TZID=America/Chicago:20260811T153000
+SUMMARY: PBC Board Meeting
+X-ALT-DESC;FMTTYPE=text/html: <p>[vc_row disable_element="yes"][vc_column][
+ vc_empty_space height="16px"][vc_column_text]</p><p>Second Floor Board Room
+ <br />Richard J. Daley Center<br />50 West Washington Street</p><p>[/vc_col
+ umn_text][/vc_column][/vc_row][vc_row disable_element="yes"][vc_column][vc_
+ text_separator title="Board Material"][/vc_column][/vc_row][vc_row gap="0px
+ " css_animation="none"][vc_column width="1/4"][vc_btn title="Agenda" align=
+ "center" style="outline-custom" outline_custom_color="#d51f35" outline_cust
+ om_hover_background="#d51f35" outline_custom_hover_text="#ffffff" link="url
+ :https%3A%2F%2Fpbcchicago.com%2Fwp-content%2Fuploads%2F2026%2F08%2FMA_PBC_M
+ PW_genl20260811.pdf" button_block="true"][/vc_column][vc_column width="1/4"
+ ][vc_btn title="Presentation" align="center" style="outline-custom" outline
+ _custom_color="#d51f35" outline_custom_hover_background="#d51f35" outline_c
+ ustom_hover_text="#ffffff" link="url:https%3A%2F%2Fpbcchicago.com%2Fwp-cont
+ ent%2Fuploads%2F2026%2F08%2FPPT_PBC_BDP_FINALBoardPres_-20260810.web_.pdf" 
+ button_block="true"][/vc_column][vc_column width="1/4"][vc_btn title="Summa
+ ry" align="center" style="outline-custom" outline_custom_color="#d51f35" ou
+ tline_custom_hover_background="#d51f35" outline_custom_hover_text="#ffffff"
+  link="url:https%3A%2F%2Fpbcchicago.com%2Fwp-content%2Fuploads%2F2026%2F08%
+ 2FSummary-combined-20260811.pdf|title:Summary|target:_blank" button_block="
+ true"][/vc_column][vc_column width="1/4"][vc_btn title="Minutes" align="cen
+ ter" style="outline-custom" outline_custom_color="#d51f35" outline_custom_h
+ over_background="#d51f35" outline_custom_hover_text="#ffffff" link="url:htt
+ ps%3A%2F%2Fpbcchicago.com%2Fwp-content%2Fuploads%2F2026%2F09%2FA3.-AUG-2026
+ Minutes.alf_.update.pdf|title:Minutes|target:_blank" button_block="true"][/
+ vc_column][/vc_row][vc_row disable_element="yes"][vc_column width="1/4"][/v
+ c_column][vc_column width="1/4"][/vc_column][vc_column width="1/4"][/vc_col
+ umn][vc_column width="1/4"][/vc_column][/vc_row][vc_row css=".vc_custom_154
+ 9575085405{margin-top: 24px !important\;}"][vc_column][vc_text_separator ti
+ tle="Board Actions"][/vc_column][/vc_row][vc_row gap="0px"][vc_column][vc_t
+ ta_accordion collapsible_all="true" active_section="0"][vc_tta_section titl
+ e="Change Orders" tab_id="1549575528710-5fdb5565-e560"][vc_row_inner gap="2
+ 0"][vc_column_inner width="1/2"][vc_column_text]</p><table class="aligncent
+ er" style="border-color: #363636\;" border="1px"><tbody><tr><th style="back
+ ground-color: #d51f35\; width: 800px\; text-align: center\;" colspan="2"></
+ th></tr><tr><td style="width: 150px\;"><strong>Project: </strong></td><td s
+ tyle="width: 650px\;">Kenwood Academy Link and Mechanical Project</td></tr>
+ <tr><td style="width: 150px\;"><strong>Company: </strong></td><td style="wi
+ dth: 650px\;"><a href="https://pbcchicago.com/contractors/f-h-paschen-assoc
+ iates-inc/">F.H. Paschen & Associates\, Inc.</a></td></tr><tr><td style="wi
+ dth: 150px\;"><strong>Contract:</strong></td><td style="width: 650px\;"><a 
+ href="https://pbcchicago.com/contracts/c1602r/">C1602R</a></td></tr><tr><td
+  style="width: 150px\;"><strong>Amount: </strong></td><td style="width: 650
+ px\;">$52\,138.12</td></tr></tbody></table><p>[/vc_column_text][vc_column_t
+ ext]</p><table class="aligncenter" style="border-color: #363636\;" border="
+ 1px"><tbody><tr><th style="background-color: #d51f35\; width: 800px\; text-
+ align: center\;" colspan="2"></th></tr><tr><td style="width: 150px\;"><stro
+ ng>Project: </strong></td><td style="width: 650px\;">CDOT Capital Program A
+ lleys (various locations) Package 6</td></tr><tr><td style="width: 150px\;"
+ ><strong>Company: </strong></td><td style="width: 650px\;"><a href="https:/
+ /pbcchicago.com/contractors/capitol-cement-company-inc/">Capitol Cement Com
+ pany\, Inc.</a></td></tr><tr><td style="width: 150px\;"><strong>Contract:</
+ strong></td><td style="width: 650px\;"><a href="https://pbcchicago.com/cont
+ racts/c1627/">C1627</a></td></tr><tr><td style="width: 150px\;"><strong>Amo
+ unt: </strong></td><td style="width: 650px\;">($150\,000.00)</td></tr></tbo
+ dy></table><p>[/vc_column_text][vc_column_text]</p><table class="aligncente
+ r" style="border-color: #363636\;" border="1px"><tbody><tr><th style="backg
+ round-color: #d51f35\; width: 800px\; text-align: center\;" colspan="2"></t
+ h></tr><tr><td style="width: 150px\;"><strong>Project: </strong></td><td st
+ yle="width: 650px\;">FPDCC Restroom Rehabilitation District wide Busse Wood
+ s and Dan Ryan Woods</td></tr><tr><td style="width: 150px\;"><strong>Compan
+ y: </strong></td><td style="width: 650px\;">Alfa Chicago\, Inc.</td></tr><t
+ r><td style="width: 150px\;"><strong>Contract:</strong></td><td style="widt
+ h: 650px\;"><a href="https://pbcchicago.com/contracts/c1615/">C1615</a></td
+ ></tr><tr><td style="width: 150px\;"><strong>Amount: </strong></td><td styl
+ e="width: 650px\;">$73\,605.56</td></tr></tbody></table><p>[/vc_column_text
+ ][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_
+ inner][/vc_tta_section][vc_tta_section title="Partial Undertaking Request" 
+ tab_id="1549575985844-161ad645-046a"][vc_row_inner gap="20"][vc_column_inne
+ r width="1/2"][vc_column_text]</p><table class="aligncenter" style="border-
+ color: #363636\;" border="1px"><tbody><tr><th style="background-color: #d51
+ f35\; width: 817px\; text-align: center\;" colspan="2"></th></tr><tr><td st
+ yle="width: 150px\;"><strong>Project: </strong></td><td style="width: 650px
+ \;">Municipal Bus Station Safety and Security Feasibility Study</td></tr><t
+ r><td style="width: 150px\;"><strong>Details: </strong></td><td style="widt
+ h: 650px\;">Partial Undertaking in the amount of $200\,000</td></tr></tbody
+ ></table><p>[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"
+ ][/vc_column_inner][/vc_row_inner][/vc_tta_section][vc_tta_section title="C
+ onstruction Contracts" tab_id="1549576159627-889dae5a-7f75"][vc_row_inner g
+ ap="20"][vc_column_inner width="1/2"][vc_column_text]</p><table class="alig
+ ncenter" style="border-color: #363636\;" border="1px"><tbody><tr><th style=
+ "background-color: #d51f35\; width: 800px\; text-align: center\;" colspan="
+ 2"></th></tr><tr><td style="width: 150px\;"><strong>Project: </strong></td>
+ <td style="width: 650px\;">CDOT Capital Program Alleys (Various Locations) 
+ Package 10</td></tr><tr><td style="width: 150px\;"><strong>Company: </stron
+ g></td><td style="width: 650px\;"><a href="https://pbcchicago.com/contracto
+ rs/sumit-construction-co-inc/">Sumit Construction Co.\, Inc.</a></td></tr><
+ tr><td style="width: 150px\;"><strong>Amount: </strong></td><td style="widt
+ h: 650px\;">$4\,100\,887.50</td></tr><tr><td style="width: 150px\;"><strong
+ >Details: </strong></td><td style="width: 650px\;">Contract C1633</td></tr>
+ </tbody></table><p>[/vc_column_text][vc_column_text]</p><table class="align
+ center" style="border-color: #363636\;" border="1px"><tbody><tr><th style="
+ background-color: #d51f35\; width: 800px\; text-align: center\;" colspan="2
+ "></th></tr><tr><td style="width: 150px\;"><strong>Project: </strong></td><
+ td style="width: 650px\;">Sherman Park Branch Library - Repairs and Renovat
+ ions</td></tr><tr><td style="width: 150px\;"><strong>Company: </strong></td
+ ><td style="width: 650px\;">Angstrom\, LLC d/b/a/Angstrom Design + Build</t
+ d></tr><tr><td style="width: 150px\;"><strong>Amount: </strong></td><td sty
+ le="width: 650px\;">$2\,697\,990.00</td></tr><tr><td style="width: 150px\;"
+ ><strong>Details: </strong></td><td style="width: 650px\;">Contract C1630</
+ td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner][vc_column_in
+ ner width="1/2"][/vc_column_inner][/vc_row_inner][/vc_tta_section][/vc_tta_
+ accordion][/vc_column][/vc_row]</p>
+CATEGORIES:Board Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-board-meeting-80/
+END:VEVENT
+BEGIN:VEVENT
+UID:20260920T0643Z-1789886633.69-EO-123484-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20251118T200948Z
+LAST-MODIFIED:20261014T164112Z
+DTSTART;TZID=America/Chicago:20260903T130000
+DTEND;TZID=America/Chicago:20260903T140000
+SUMMARY: PBC Administrative Operations Committee
+DESCRIPTION: Agenda Minutes  
+X-ALT-DESC;FMTTYPE=text/html: <p><a href="https://pbcchicago.com/wp-content
+ /uploads/2026/09/MA_PBC_MPW_AOagenda20260903.pdf">Agenda</a></p><p><a href=
+ "https://pbcchicago.com/wp-content/uploads/2026/10/A1.-MM_PBC_MPW_AOMINUTES
+ _20260806.pdf">Minutes</a></p><p> </p>
+CATEGORIES:Administrative Operations Committee Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-administrative-operat
+ ions-committee-44/
+END:VEVENT
+BEGIN:VEVENT
+UID:20260920T0643Z-1789886633.69-EO-123413-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20251023T133938Z
+LAST-MODIFIED:20261014T163610Z
+DTSTART;TZID=America/Chicago:20260908T143000
+DTEND;TZID=America/Chicago:20260908T153000
+SUMMARY: PBC Board Meeting
+X-ALT-DESC;FMTTYPE=text/html: <p>[vc_row disable_element="yes"][vc_column][
+ vc_empty_space height="16px"][vc_column_text]</p><p>Second Floor Board Room
+ <br />Richard J. Daley Center<br />50 West Washington Street</p><p>[/vc_col
+ umn_text][/vc_column][/vc_row][vc_row][vc_column][vc_video link="https://yo
+ utube.com/live/YiAAMzyX7s4?feature=share"][/vc_column][/vc_row][vc_row gap=
+ "0px"][vc_column][vc_text_separator title="Board Material"][/vc_column][/vc
+ _row][vc_row gap="0px"][vc_column width="1/4"][vc_btn title="Agenda" align=
+ "center" style="outline-custom" outline_custom_color="#d51f35" outline_cust
+ om_hover_background="#d51f35" outline_custom_hover_text="#ffffff" link="url
+ :https%3A%2F%2Fpbcchicago.com%2Fwp-content%2Fuploads%2F2026%2F09%2FMA_PBC_M
+ PW_genl20260908.pdf" button_block="true"][/vc_column][vc_column width="1/4"
+ ][vc_btn title="Presentation" align="center" style="outline-custom" outline
+ _custom_color="#d51f35" outline_custom_hover_background="#d51f35" outline_c
+ ustom_hover_text="#ffffff" link="url:https%3A%2F%2Fpbcchicago.com%2Fwp-cont
+ ent%2Fuploads%2F2026%2F09%2FPPT_PBC_BDP_FINALBoardPres_-20260908.web_.pdf" 
+ button_block="true"][/vc_column][vc_column width="1/4"][vc_btn title="Summa
+ ry" align="center" style="outline-custom" outline_custom_color="#d51f35" ou
+ tline_custom_hover_background="#d51f35" outline_custom_hover_text="#ffffff"
+  link="url:https%3A%2F%2Fpbcchicago.com%2Fwp-content%2Fuploads%2F2026%2F09%
+ 2Fboard-summary.pdf|title:Summary|target:_blank" button_block="true"][/vc_c
+ olumn][vc_column width="1/4"][vc_btn title="Minutes" align="center" style="
+ outline-custom" outline_custom_color="#d51f35" outline_custom_hover_backgro
+ und="#d51f35" outline_custom_hover_text="#ffffff" link="url:https%3A%2F%2Fp
+ bcchicago.com%2Fwp-content%2Fuploads%2F2026%2F10%2FA3.-Sept-2026Minutes.alf
+ _.mpupdate.pdf|title:Minutes|target:_blank" button_block="true"][/vc_column
+ ][/vc_row][vc_row disable_element="yes"][vc_column width="1/4"][/vc_column]
+ [vc_column width="1/4"][/vc_column][vc_column width="1/4"][/vc_column][vc_c
+ olumn width="1/4"][/vc_column][/vc_row][vc_row css=".vc_custom_154957508540
+ 5{margin-top: 24px !important\;}"][vc_column][vc_text_separator title="Boar
+ d Actions"][/vc_column][/vc_row][vc_row gap="0px"][vc_column][vc_tta_accord
+ ion collapsible_all="true" active_section="0"][vc_tta_section title="Task O
+ rders" tab_id="1543348208885-94178b71-77ee"][vc_row_inner gap="20"][vc_colu
+ mn_inner width="1/2"][vc_column_text]</p><table class="aligncenter" style="
+ border-color: #363636\;" border="1px"><tbody><tr><th style="background-colo
+ r: #d51f35\; width: 800px\; text-align: center\;" colspan="2">04046-PS3083A
+ -002</th></tr><tr><td style="width: 150px\;"><strong>Services:</strong></td
+ ><td style="width: 650px\;">Surveyor</td></tr><tr><td style="width: 150px\;
+ "><strong>Project: </strong></td><td style="width: 650px\;">Title II Transi
+ tion Plan</td></tr><tr><td style="width: 150px\;"><strong>Company: </strong
+ ></td><td style="width: 650px\;">American Surveying & Engineering\, Ltd.</t
+ d></tr><tr><td style="width: 150px\;"><strong>Amount: </strong></td><td sty
+ le="width: 650px\;">$58\,511.96</td></tr><tr><td style="width: 150px\;"><st
+ rong>Details: </strong></td><td style="width: 650px\;">PS3083A-002</td></tr
+ ></tbody></table><p>[/vc_column_text][/vc_column_inner][vc_column_inner wid
+ th="1/2"][/vc_column_inner][/vc_row_inner][/vc_tta_section][vc_tta_section 
+ title="Change Orders" tab_id="1549575528710-5fdb5565-e560"][vc_row_inner ga
+ p="20"][vc_column_inner width="1/2"][vc_column_text]</p><table class="align
+ center" style="border-color: #363636\;" border="1px"><tbody><tr><th style="
+ background-color: #d51f35\; width: 800px\; text-align: center\;" colspan="2
+ "></th></tr><tr><td style="width: 150px\;"><strong>Project: </strong></td><
+ td style="width: 650px\;">Kenwood Academy Link and Mechanical Project</td><
+ /tr><tr><td style="width: 150px\;"><strong>Company: </strong></td><td style
+ ="width: 650px\;"><a href="https://pbcchicago.com/contractors/f-h-paschen-s
+ -n-nielsen-associates-llc/">F.H. Paschen\, S.N. Nielsen & Associates\, LLC<
+ /a></td></tr><tr><td style="width: 150px\;"><strong>Contract:</strong></td>
+ <td style="width: 650px\;"><a href="https://pbcchicago.com/contracts/c1602r
+ /">C1602R</a></td></tr><tr><td style="width: 150px\;"><strong>Amount: </str
+ ong></td><td style="width: 650px\;">$24\,018.72</td></tr></tbody></table><p
+ >[/vc_column_text][vc_column_text]</p><table class="aligncenter" style="bor
+ der-color: #363636\;" border="1px"><tbody><tr><th style="background-color: 
+ #d51f35\; width: 800px\; text-align: center\;" colspan="2"></th></tr><tr><t
+ d style="width: 150px\;"><strong>Project: </strong></td><td style="width: 6
+ 50px\;">Lincoln Square Brown Line Area Improvements</td></tr><tr><td style=
+ "width: 150px\;"><strong>Company: </strong></td><td style="width: 650px\;">
+ <a href="https://pbcchicago.com/contractors/f-h-paschen-s-n-nielsen-associa
+ tes-llc/">F.H. Paschen\, S.N. Nielsen & Associates\, LLC</a></td></tr><tr><
+ td style="width: 150px\;"><strong>Contract:</strong></td><td style="width: 
+ 650px\;"><a href="https://pbcchicago.com/contracts/c1612/">C1612</a></td></
+ tr><tr><td style="width: 150px\;"><strong>Amount: </strong></td><td style="
+ width: 650px\;">$46\,261.09</td></tr></tbody></table><p>[/vc_column_text][v
+ c_column_text]</p><table class="aligncenter" style="border-color: #363636\;
+ " border="1px"><tbody><tr><th style="background-color: #d51f35\; width: 800
+ px\; text-align: center\;" colspan="2"></th></tr><tr><td style="width: 150p
+ x\;"><strong>Project: </strong></td><td style="width: 650px\;">CDOT Alleys 
+ (various locations) Package 5</td></tr><tr><td style="width: 150px\;"><stro
+ ng>Company: </strong></td><td style="width: 650px\;"><a href="https://pbcch
+ icago.com/contractors/sumit-construction-co-inc/">Sumit Construction Co.\, 
+ Inc.</a></td></tr><tr><td style="width: 150px\;"><strong>Contract:</strong>
+ </td><td style="width: 650px\;"><a href="https://pbcchicago.com/contracts/c
+ 1626/">C1626</a></td></tr><tr><td style="width: 150px\;"><strong>Amount: </
+ strong></td><td style="width: 650px\;">($100\,000.00) credit</td></tr></tbo
+ dy></table><p>[/vc_column_text][vc_column_text]</p><table class="aligncente
+ r" style="border-color: #363636\;" border="1px"><tbody><tr><th style="backg
+ round-color: #d51f35\; width: 800px\; text-align: center\;" colspan="2"></t
+ h></tr><tr><td style="width: 150px\;"><strong>Project: </strong></td><td st
+ yle="width: 650px\;">FPDCC Restroom Rehabilitation Districtwide (Busse Wood
+ s)</td></tr><tr><td style="width: 150px\;"><strong>Company: </strong></td><
+ td style="width: 650px\;"><a href="https://pbcchicago.com/contractors/alfa-
+ chicago-inc/">ALFA Chicago Inc.</a></td></tr><tr><td style="width: 150px\;"
+ ><strong>Contract:</strong></td><td style="width: 650px\;"><a href="https:/
+ /pbcchicago.com/contracts/c1615/">C1615</a></td></tr><tr><td style="width: 
+ 150px\;"><strong>Amount: </strong></td><td style="width: 650px\;">$87\,094.
+ 36</td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner][vc_colum
+ n_inner width="1/2"][/vc_column_inner][/vc_row_inner][/vc_tta_section][vc_t
+ ta_section title="Engineer of Record Appointment" tab_id="1549576334031-183
+ 3adbf-850b"][vc_row_inner gap="20"][vc_column_inner width="1/2"][vc_column_
+ text]</p><table class="aligncenter" style="border-color: #363636\;" border=
+ "1px"><tbody><tr><th style="background-color: #d51f35\; width: 800px\; text
+ -align: center\;" colspan="2"></th></tr><tr><td style="width: 150px\;"><str
+ ong>Project: </strong></td><td style="width: 650px\;">Municipal Bus Station
+  Safety and Security Feasibility Study</td></tr><tr><td style="width: 150px
+ \;"><strong>Company: </strong></td><td style="width: 650px\;">dbHMS</td></t
+ r><tr><td style="width: 150px\;"><strong>Details: </strong></td><td style="
+ width: 650px\;"></td></tr></tbody></table><p>[/vc_column_text][/vc_column_i
+ nner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][/vc_tta
+ _section][/vc_tta_accordion][/vc_column][/vc_row]</p>
+CATEGORIES:Board Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-board-meeting-81/
+END:VEVENT
+BEGIN:VEVENT
+UID:20260920T0643Z-1789886633.69-EO-123485-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20251118T201321Z
+LAST-MODIFIED:20261117T152357Z
+DTSTART;TZID=America/Chicago:20260924T160000
+DTEND;TZID=America/Chicago:20260924T170000
+SUMMARY: PBC Administrative Operations Committee
+DESCRIPTION: Notice  Agenda Minutes
+X-ALT-DESC;FMTTYPE=text/html: <p><a href="https://pbcchicago.com/wp-content
+ /uploads/2026/09/NT_PBC_MPW_datechangeAO_20260827.pdf">Notice </a></p><p><a
+  href="https://pbcchicago.com/wp-content/uploads/2026/09/MA_PBC_MPW_AOagend
+ a20250924.pdf">Agenda</a></p><p><a href="https://pbcchicago.com/wp-content/
+ uploads/2026/11/A1.-MM_PBC_MPW_AOMINUTES_20260924.pdf">Minutes</a></p>
+CATEGORIES:Administrative Operations Committee Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-administrative-operat
+ ions-committee-45/
+END:VEVENT
+BEGIN:VEVENT
+UID:20260920T0643Z-1789886633.7-EO-123414-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20251023T134056Z
+LAST-MODIFIED:20261117T153141Z
+DTSTART;TZID=America/Chicago:20261001T143000
+DTEND;TZID=America/Chicago:20261001T153000
+SUMMARY: PBC Board Meeting
+X-ALT-DESC;FMTTYPE=text/html: <p>[vc_row hide_element="true"][vc_column][vc
+ _empty_space height="16px"][vc_column_text]</p><p>Second Floor Board Room<b
+ r />Richard J. Daley Center<br />50 West Washington Street</p><p>[/vc_colum
+ n_text][/vc_column][/vc_row][vc_row][vc_column][vc_video link="https://www.
+ youtube.com/watch?v=XF9IBDzr-6o"][/vc_column][/vc_row][vc_row gap="0px"][vc
+ _column][vc_text_separator title="Board Material"][/vc_column][/vc_row][vc_
+ row gap="0px"][vc_column width="1/4"][vc_btn title="Agenda" align="center" 
+ style="outline-custom" outline_custom_color="#d51f35" outline_custom_hover_
+ background="#d51f35" outline_custom_hover_text="#ffffff" link="url:https%3A
+ %2F%2Fpbcchicago.com%2Fwp-content%2Fuploads%2F2026%2F10%2FMA_PBC_MPW_genl20
+ 261001.pdf" button_block="true"][/vc_column][vc_column width="1/4"][vc_btn 
+ title="Presentation" align="center" style="outline-custom" outline_custom_c
+ olor="#d51f35" outline_custom_hover_background="#d51f35" outline_custom_hov
+ er_text="#ffffff" link="url:https%3A%2F%2Fpbcchicago.com%2Fwp-content%2Fupl
+ oads%2F2026%2F10%2FPPT_PBC_BDP_FINALBoardPres_-20261001web.pdf|title:Minute
+ s|target:_blank" button_block="true"][/vc_column][vc_column width="1/4"][vc
+ _btn title="Summary" align="center" style="outline-custom" outline_custom_c
+ olor="#d51f35" outline_custom_hover_background="#d51f35" outline_custom_hov
+ er_text="#ffffff" link="url:https%3A%2F%2Fpbcchicago.com%2Fwp-content%2Fupl
+ oads%2F2026%2F10%2Fsummary.pdf|title:Summary|target:_blank" button_block="t
+ rue"][/vc_column][vc_column width="1/4"][vc_btn title="Minutes" align="cent
+ er" style="outline-custom" outline_custom_color="#d51f35" outline_custom_ho
+ ver_background="#d51f35" outline_custom_hover_text="#ffffff" link="url:http
+ s%3A%2F%2Fpbcchicago.com%2Fwp-content%2Fuploads%2F2026%2F11%2FA3.-October-2
+ 026-Minutes.final_.pdf|title:Minutes|target:_blank" button_block="true"][/v
+ c_column][/vc_row][vc_row hide_element="true"][vc_column width="1/4"][/vc_c
+ olumn][vc_column width="1/4"][/vc_column][vc_column width="1/4"][/vc_column
+ ][vc_column width="1/4"][/vc_column][/vc_row][vc_row css=".vc_custom_154957
+ 5085405{margin-top: 24px !important\;}"][vc_column][vc_text_separator title
+ ="Board Actions"][/vc_column][/vc_row][vc_row gap="0px"][vc_column][vc_tta_
+ accordion collapsible_all="true" active_section="0"][vc_tta_section title="
+ Change Orders" tab_id="1549575528710-5fdb5565-e560"][vc_row_inner gap="20"]
+ [vc_column_inner width="1/2"][vc_column_text]</p><table class="aligncenter"
+  style="border-color: #363636\;" border="1px"><tbody><tr><th style="backgro
+ und-color: #d51f35\; width: 800px\; text-align: center\;" colspan="2"></th>
+ </tr><tr><td style="width: 150px\;"><strong>Project: </strong></td><td styl
+ e="width: 650px\;">Kenwood Academy Link and Mechanical Project</td></tr><tr
+ ><td style="width: 150px\;"><strong>Company: </strong></td><td style="width
+ : 650px\;"><a href="https://pbcchicago.com/contractors/f-h-paschen-s-n-niel
+ sen-associates-llc/">F.H. Paschen\, S.N. Nielsen & Associates\, LLC</a></td
+ ></tr><tr><td style="width: 150px\;"><strong>Contract:</strong></td><td sty
+ le="width: 650px\;"><a href="https://pbcchicago.com/contracts/c1602r/">C160
+ 2R</a></td></tr><tr><td style="width: 150px\;"><strong>Amount: </strong></t
+ d><td style="width: 650px\;">$98\,631.78</td></tr></tbody></table><p>[/vc_c
+ olumn_text][vc_column_text]</p><table class="aligncenter" style="border-col
+ or: #363636\;" border="1px"><tbody><tr><th style="background-color: #d51f35
+ \; width: 800px\; text-align: center\;" colspan="2"></th></tr><tr><td style
+ ="width: 150px\;"><strong>Project: </strong></td><td style="width: 650px\;"
+ >CDOT WPA Street Reconstruction (West Barry Avenue)</td></tr><tr><td style=
+ "width: 150px\;"><strong>Company: </strong></td><td style="width: 650px\;">
+ <a href="https://pbcchicago.com/contractors/benchmark-construction-co-inc/"
+ >Benchmark Construction Co.\, Inc.</a></td></tr><tr><td style="width: 150px
+ \;"><strong>Contract:</strong></td><td style="width: 650px\;"><a href="http
+ s://pbcchicago.com/contracts/c1619/">C1619</a></td></tr><tr><td style="widt
+ h: 150px\;"><strong>Amount: </strong></td><td style="width: 650px\;">Credit
+  ($25\,000.00)</td></tr></tbody></table><p>[/vc_column_text][vc_column_text
+ ]</p><table class="aligncenter" style="border-color: #363636\;" border="1px
+ "><tbody><tr><th style="background-color: #d51f35\; width: 800px\; text-ali
+ gn: center\;" colspan="2"></th></tr><tr><td style="width: 150px\;"><strong>
+ Project: </strong></td><td style="width: 650px\;">CDOT WPA Street Reconstru
+ ction (Bryn Mawr - Knox and Bryn Mawr - Lawler)</td></tr><tr><td style="wid
+ th: 150px\;"><strong>Company: </strong></td><td style="width: 650px\;"><a h
+ ref="https://pbcchicago.com/contractors/mys-incorporated/">MYS Incorporated
+ </a></td></tr><tr><td style="width: 150px\;"><strong>Contract:</strong></td
+ ><td style="width: 650px\;"><a href="https://pbcchicago.com/contracts/c1628
+ /">C1628</a></td></tr><tr><td style="width: 150px\;"><strong>Amount: </stro
+ ng></td><td style="width: 650px\;">Credit ($55\,000.00)</td></tr></tbody></
+ table><p>[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][/
+ vc_column_inner][/vc_row_inner][/vc_tta_section][vc_tta_section title="Revi
+ sed Undertaking Request" tab_id="1549575985844-161ad645-046a"][vc_row_inner
+  gap="20"][vc_column_inner width="1/2"][vc_column_text]</p><table class="al
+ igncenter" style="border-color: #363636\;" border="1px"><tbody><tr><th styl
+ e="background-color: #d51f35\; width: 817px\; text-align: center\;" colspan
+ ="2"></th></tr><tr><td style="width: 150px\;"><strong>Project: </strong></t
+ d><td style="width: 650px\;"><a href="https://pbcchicago.com/projects/dfss-
+ bronzeville-regional-senior-center/">DFSS Bronzeville Regional Senior Cente
+ r</a></td></tr><tr><td style="width: 150px\;"><strong>Details: </strong></t
+ d><td style="width: 650px\;">Revised Undertaking Request in the total amoun
+ t of $31\,000\,000.</td></tr></tbody></table><p>[/vc_column_text][/vc_colum
+ n_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][/vc_
+ tta_section][vc_tta_section title="Budget Approvals" tab_id="1549576777080-
+ faae58a3-758e"][vc_row_inner gap="20"][vc_column_inner width="1/2"][vc_colu
+ mn_text]</p><table class="aligncenter" style="border-color: #363636\;" bord
+ er="1px"><tbody><tr><th style="background-color: #d51f35\; width: 817px\; t
+ ext-align: center\;" colspan="2"></th></tr><tr><td style="width: 150px\;"><
+ strong>Details: </strong></td><td style="width: 650px\;">Approval of the PB
+ C's 2027 Administrative Budget.</td></tr></tbody></table><p>[/vc_column_tex
+ t][vc_column_text]</p><table class="aligncenter" style="border-color: #3636
+ 36\;" border="1px"><tbody><tr><th style="background-color: #d51f35\; width:
+  817px\; text-align: center\;" colspan="2"></th></tr><tr><td style="width: 
+ 150px\;"><strong>Details: </strong></td><td style="width: 650px\;">Approval
+  of the Richard J. Daley Center 2027 Operating and Capital Budget.</td></tr
+ ></tbody></table><p>[/vc_column_text][/vc_column_inner][vc_column_inner wid
+ th="1/2"][/vc_column_inner][/vc_row_inner][/vc_tta_section][vc_tta_section 
+ title="Nomination and Election of Chairman and Officers" tab_id="1549576862
+ 158-ef050e19-0fe1"][vc_row_inner gap="20"][vc_column_inner width="1/2"][vc_
+ column_text]</p><table class="aligncenter" style="border-color: #363636\;" 
+ border="1px"><tbody><tr><th style="background-color: #d51f35\; width: 817px
+ \; text-align: center\;" colspan="2"></th></tr><tr><td style="width: 150px\
+ ;"><strong>Details: </strong></td><td style="width: 650px\;">Chairman\, Bra
+ ndon Johnson</p><p>Secretary\, Mary Pat Witry</p><p>Assistant Secretary\, J
+ essica Higgins</p><p>Treasurer\, Arnold Randall</p><p>Assistant Treasurer\,
+  Tanya Foucher Weekley</td></tr></tbody></table><p>[/vc_column_text][/vc_co
+ lumn_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][/
+ vc_tta_section][vc_tta_section title="Commissioner Appointments" tab_id="15
+ 49577292876-edee9666-5e22"][vc_row_inner gap="20"][vc_column_inner width="1
+ /2"][vc_column_text]</p><table class="aligncenter" style="border-color: #36
+ 3636\;" border="1px"><tbody><tr><th style="background-color: #d51f35\; widt
+ h: 800px\; text-align: center\;" colspan="2"></th></tr><tr><td style="width
+ : 150px\;"><strong>Name: </strong></td><td style="width: 650px\;"><a href="
+ https://pbcchicago.com/kari-k-steele/">Kari K. Steele</a></td></tr><tr><td 
+ style="width: 150px\;"><strong>Appointment: </strong></td><td style="width:
+  650px\;">Commissioner of the PBC</td></tr><tr><td style="width: 150px\;"><
+ strong>Term End Date: </strong></td><td style="width: 650px\;">September 30
+ \, 2031</td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner][vc_
+ column_inner width="1/2"][/vc_column_inner][/vc_row_inner][/vc_tta_section]
+ [/vc_tta_accordion][/vc_column][/vc_row]</p>
+CATEGORIES:Board Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-board-meeting-82/
+END:VEVENT
+BEGIN:VEVENT
+UID:20260920T0643Z-1789886633.72-EO-123486-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20251118T201434Z
+LAST-MODIFIED:20261102T201402Z
+DTSTART;TZID=America/Chicago:20261104T130000
+DTEND;TZID=America/Chicago:20261104T140000
+SUMMARY: PBC Administrative Operations Committee
+DESCRIPTION: Agenda
+X-ALT-DESC;FMTTYPE=text/html: <p><a href="https://pbcchicago.com/wp-content
+ /uploads/2026/11/MA_PBC_MPW_AOagenda20261104.pdf">Agenda</a></p>
+CATEGORIES:Administrative Operations Committee Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-administrative-operat
+ ions-committee-46/
+END:VEVENT
+BEGIN:VEVENT
+UID:20260920T0643Z-1789886633.72-EO-123415-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20251023T134213Z
+LAST-MODIFIED:20261112T164043Z
+DTSTART;TZID=America/Chicago:20261110T143000
+DTEND;TZID=America/Chicago:20261110T153000
+SUMMARY: PBC Board Meeting
+X-ALT-DESC;FMTTYPE=text/html: <p>[vc_row disable_element="yes"][vc_column][
+ vc_empty_space height="16px"][vc_column_text]</p><p>Second Floor Board Room
+ <br />Richard J. Daley Center<br />50 West Washington Street</p><p>[/vc_col
+ umn_text][/vc_column][/vc_row][vc_row gap="0px"][vc_column][vc_text_separat
+ or title="Board Material"][/vc_column][/vc_row][vc_row gap="0px"][vc_column
+  width="1/4"][vc_btn title="Agenda" align="center" style="outline-custom" o
+ utline_custom_color="#d51f35" outline_custom_hover_background="#d51f35" out
+ line_custom_hover_text="#ffffff" link="url:https%3A%2F%2Fpbcchicago.com%2Fw
+ p-content%2Fuploads%2F2026%2F11%2FMA_PBC_MPW_genl20261110.pdf" button_block
+ ="true"][/vc_column][vc_column width="1/4"][vc_btn title="Presentation" ali
+ gn="center" style="outline-custom" outline_custom_color="#d51f35" outline_c
+ ustom_hover_background="#d51f35" outline_custom_hover_text="#ffffff" link="
+ url:https%3A%2F%2Fpbcchicago.com%2Fwp-content%2Fuploads%2F2026%2F11%2FPPT_P
+ BC_BDP_FINALBoardPres_-20261105.web_.pdf" button_block="true"][/vc_column][
+ vc_column width="1/4"][vc_btn title="Summary" align="center" style="outline
+ -custom" outline_custom_color="#d51f35" outline_custom_hover_background="#d
+ 51f35" outline_custom_hover_text="#ffffff" link="url:https%3A%2F%2Fpbcchica
+ go.com%2Fwp-content%2Fuploads%2F2026%2F11%2Fsummary-combined.pdf|title:Summ
+ ary|target:_blank" button_block="true"][/vc_column][vc_column width="1/4"][
+ vc_btn title="Minutes" align="center" style="outline" link="||target:%20_bl
+ ank|" button_block="true"][/vc_column][/vc_row][vc_row disable_element="yes
+ "][vc_column width="1/4"][/vc_column][vc_column width="1/4"][/vc_column][vc
+ _column width="1/4"][/vc_column][vc_column width="1/4"][vc_btn title="Minut
+ es" align="center" style="outline-custom" outline_custom_color="#d51f35" ou
+ tline_custom_hover_background="#d51f35" outline_custom_hover_text="#ffffff"
+  link="|title:Minutes|target:%20_blank|" button_block="true"][/vc_column][/
+ vc_row][vc_row css=".vc_custom_1549575085405{margin-top: 24px !important\;}
+ "][vc_column][vc_text_separator title="Board Actions"][/vc_column][/vc_row]
+ [vc_row gap="0px"][vc_column][vc_tta_accordion collapsible_all="true" activ
+ e_section="0"][vc_tta_section title="Professional Services Contracts" tab_i
+ d="1543348682716-a3df6dc6-28a1"][vc_row_inner gap="20"][vc_column_inner wid
+ th="1/2"][vc_column_text]</p><table class="aligncenter" style="border-color
+ : #363636\;" border="1px"><tbody><tr><th style="background-color: #d51f35\;
+  width: 800px\; text-align: center\;" colspan="2"></th></tr><tr><td style="
+ width: 150px\;"><strong>Service:</strong></td><td style="width: 650px\;">Co
+ nstruction Cost Estimating Services</td></tr><tr><td style="width: 150px\;"
+ ><strong>Project: </strong></td><td style="width: 650px\;">Program-wide</td
+ ></tr><tr><td style="width: 150px\;"><strong>Company: </strong></td><td sty
+ le="width: 650px\;">CCS International\, LLC</p><p>The Concord Consulting  G
+ roup\, LLC</p><p>Gardiner & Theobald\, LLC</p><p>Rider Levett Bucknall\, Lt
+ d.</p><p>Vistera Construction Services\, Inc.</td></tr><tr><td style="width
+ : 150px\;"><strong>Amount: </strong></td><td style="width: 650px\;">NTE: $1
+ \,500\,000 Master Term Agreements</td></tr><tr><td style="width: 150px\;"><
+ strong>Details: </strong></td><td style="width: 650px\;">PS3107</td></tr></
+ tbody></table><p>[/vc_column_text][/vc_column_inner][vc_column_inner width=
+ "1/2"][/vc_column_inner][/vc_row_inner][/vc_tta_section][vc_tta_section tit
+ le="Change Order Report" tab_id="1549575528710-5fdb5565-e560"][vc_row_inner
+  gap="20"][vc_column_inner width="1/2"][vc_column_text]</p><table class="al
+ igncenter" style="border-color: #363636\;" border="1px"><tbody><tr><th styl
+ e="background-color: #d51f35\; width: 800px\; text-align: center\;" colspan
+ ="2"></th></tr><tr><td style="width: 150px\;"><strong>Project: </strong></t
+ d><td style="width: 650px\;">Kenwood Academy Link and Mechanical Project</t
+ d></tr><tr><td style="width: 150px\;"><strong>Company: </strong></td><td st
+ yle="width: 650px\;"><a href="https://pbcchicago.com/contractors/f-h-pasche
+ n-s-n-nielsen-associates-llc/">F.H. Paschen\, S.N. Nielsen &  Associates\, 
+ LLC</a></td></tr><tr><td style="width: 150px\;"><strong>Contract:</strong><
+ /td><td style="width: 650px\;"><a href="https://pbcchicago.com/contracts/c1
+ 602r/">C1602R</a></td></tr><tr><td style="width: 150px\;"><strong>Amount: <
+ /strong></td><td style="width: 650px\;">$1\,141\,400.14</td></tr></tbody></
+ table><p>[/vc_column_text][vc_column_text]</p><table class="aligncenter" st
+ yle="border-color: #363636\;" border="1px"><tbody><tr><th style="background
+ -color: #d51f35\; width: 800px\; text-align: center\;" colspan="2"></th></t
+ r><tr><td style="width: 150px\;"><strong>Project: </strong></td><td style="
+ width: 650px\;">Lincoln Square Brown Line Area Improvements</td></tr><tr><t
+ d style="width: 150px\;"><strong>Company: </strong></td><td style="width: 6
+ 50px\;"><a href="https://pbcchicago.com/contractors/f-h-paschen-s-n-nielsen
+ -associates-llc/">F.H. Paschen\, S.N. Nielsen &  Associates\, LLC</a></td><
+ /tr><tr><td style="width: 150px\;"><strong>Contract:</strong></td><td style
+ ="width: 650px\;"><a href="https://pbcchicago.com/contracts/c1612/">C1612</
+ a></td></tr><tr><td style="width: 150px\;"><strong>Amount: </strong></td><t
+ d style="width: 650px\;">$383\,353.03</td></tr></tbody></table><p>[/vc_colu
+ mn_text][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/
+ vc_row_inner][/vc_tta_section][vc_tta_section title="Undertaking Requests" 
+ tab_id="1549575985844-161ad645-046a"][vc_row_inner gap="20"][vc_column_inne
+ r width="1/2"][vc_column_text]</p><table class="aligncenter" style="border-
+ color: #363636\;" border="1px"><tbody><tr><th style="background-color: #d51
+ f35\; width: 817px\; text-align: center\;" colspan="2"></th></tr><tr><td st
+ yle="width: 150px\;"><strong>Project: </strong></td><td style="width: 650px
+ \;">Municipal Bus Station Safety and Security Project</td></tr><tr><td styl
+ e="width: 150px\;"><strong>Details: </strong></td><td style="width: 650px\;
+ ">Undertaking Request in the amount of $20\,000\,000.</td></tr></tbody></ta
+ ble><p>[/vc_column_text][vc_column_text]</p><table class="aligncenter" styl
+ e="border-color: #363636\;" border="1px"><tbody><tr><th style="background-c
+ olor: #d51f35\; width: 817px\; text-align: center\;" colspan="2"></th></tr>
+ <tr><td style="width: 150px\;"><strong>Project: </strong></td><td style="wi
+ dth: 650px\;">78 Development - CIP</td></tr><tr><td style="width: 150px\;">
+ <strong>Details: </strong></td><td style="width: 650px\;">Undertaking Reque
+ st in the amount of $5\,000\,000.</td></tr></tbody></table><p>[/vc_column_t
+ ext][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_r
+ ow_inner][/vc_tta_section][vc_tta_section title="Property Transfers" tab_id
+ ="1549576777080-faae58a3-758e"][vc_row_inner gap="20"][vc_column_inner widt
+ h="1/2"][vc_column_text]</p><table class="aligncenter" style="border-color:
+  #363636\;" border="1px"><tbody><tr><th style="background-color: #d51f35\; 
+ width: 817px\; text-align: center\;" colspan="2"></th></tr><tr><td style="w
+ idth: 150px\;"><strong>Details: </strong></td><td style="width: 650px\;">Ap
+ proval of a request from the Board of Education to transfer Title from PBC 
+ to the City of Chicago in Trust for the Use of Schools of the following sch
+ ool sites:</p><p>Roberto Clemente Campus Park</p><p>Orr Campus Park</p><p>M
+ arie Curie Campus Park</p><p>Whitney Young High School</td></tr></tbody></t
+ able><p>[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][/v
+ c_column_inner][/vc_row_inner][/vc_tta_section][vc_tta_section title="Contr
+ act Amendment Report" tab_id="1549576862158-ef050e19-0fe1"][vc_row_inner ga
+ p="20"][vc_column_inner width="1/2"][vc_column_text]</p><table class="align
+ center" style="border-color: #363636\;" border="1px"><tbody><tr><th style="
+ background-color: #d51f35\; width: 817px\; text-align: center\;" colspan="2
+ "></th></tr><tr><td style="width: 150px\;"><strong>Details: </strong></td><
+ td style="width: 650px\;">Amendment Report - <a href="https://pbcchicago.co
+ m/wp-content/uploads/2026/11/A4a.-RP_PBC_November2026ProposedAmendmentRepor
+ tDRAFT_20261102.pdf">View here</a></td></tr></tbody></table><p>[/vc_column_
+ text][/vc_column_inner][/vc_row_inner][/vc_tta_section][vc_tta_section titl
+ e="Intergovernmental Agreements" tab_id="1794498022700-82c0a1dd-b9ae"][vc_r
+ ow_inner gap="20"][vc_column_inner width="1/2"][vc_column_text]</p><table c
+ lass="aligncenter" style="border-color: #363636\;" border="1px"><tbody><tr>
+ <th style="background-color: #d51f35\; width: 817px\; text-align: center\;"
+  colspan="2"></th></tr><tr><td style="width: 150px\;"><strong>Details: </st
+ rong></td><td style="width: 650px\;">Approval for the Executive Director to
+  execute Intergovernmental Agreements for Grants of Services for PBC Employ
+ ees.</td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner][vc_col
+ umn_inner width="1/2"][/vc_column_inner][/vc_row_inner][/vc_tta_section][vc
+ _tta_section title="Site Designation" tab_id="1794498951472-a50f8ce4-a232"]
+ [vc_row_inner gap="20"][vc_column_inner width="1/2"][vc_column_text]</p><ta
+ ble class="aligncenter" style="border-color: #363636\;" border="1px"><tbody
+ ><tr><th style="background-color: #d51f35\; width: 817px\; text-align: cent
+ er\;" colspan="2"></th></tr><tr><td style="width: 150px\;"><strong>Details:
+  </strong></td><td style="width: 650px\;">Approval of a site designation fo
+ r the acquisition of property in the vicinity of 3100 West 51st Street for 
+ construction of the new Gage Park Branch Library.</td></tr></tbody></table>
+ <p>[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_tta_section][/vc_
+ tta_accordion][/vc_column][/vc_row]</p>
+CATEGORIES:Board Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-board-meeting-83/
+END:VEVENT
+BEGIN:VEVENT
+UID:20260920T0643Z-1789886633.74-EO-123487-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20251118T202109Z
+LAST-MODIFIED:20261125T153100Z
+DTSTART;TZID=America/Chicago:20261203T130000
+DTEND;TZID=America/Chicago:20261203T140000
+SUMMARY: PBC Administrative Operations Committee Cancellation Notice
+DESCRIPTION: Notice
+X-ALT-DESC;FMTTYPE=text/html: <p><a href="https://pbcchicago.com/wp-content
+ /uploads/2026/11/NT_PBC_MPW_AOcancellation20261203.pdf">Notice</a></p>
+CATEGORIES:Administrative Operations Committee Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-administrative-operat
+ ions-committee-47/
+END:VEVENT
+BEGIN:VEVENT
+UID:20260920T0643Z-1789886633.74-EO-123416-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20251023T134316Z
+LAST-MODIFIED:20261204T180606Z
+DTSTART;TZID=America/Chicago:20261208T143000
+DTEND;TZID=America/Chicago:20261208T153000
+SUMMARY: PBC Board Meeting Cancellation Notice
+X-ALT-DESC;FMTTYPE=text/html: <p>[vc_row hide_element="true"][vc_column][vc
+ _empty_space height="16px"][vc_column_text]</p><p>Second Floor Board Room<b
+ r />Richard J. Daley Center<br />50 West Washington Street</p><p>[/vc_colum
+ n_text][/vc_column][/vc_row][vc_row hide_element="true"][vc_column][vc_text
+ _separator title="Board Material"][/vc_column][/vc_row][vc_row][vc_column w
+ idth="1/4"][vc_btn title="Notice" align="center" style="outline-custom" out
+ line_custom_color="#d51f35" outline_custom_hover_background="#d51f35" outli
+ ne_custom_hover_text="#ffffff" link="url:https%3A%2F%2Fpbcchicago.com%2Fwp-
+ content%2Fuploads%2F2026%2F12%2FNT_PBC_MPW_BdCancel_20261208.pdf" button_bl
+ ock="true"][/vc_column][vc_column width="1/4"][vc_btn title="Presentation" 
+ align="center" style="outline" link="||target:%20_blank|" button_block="tru
+ e"][/vc_column][vc_column width="1/4"][vc_btn title="Summary" align="center
+ " style="outline" link="||target:%20_blank|" button_block="true"][/vc_colum
+ n][vc_column width="1/4"][vc_btn title="Minutes" align="center" style="outl
+ ine" link="||target:%20_blank|" button_block="true"][/vc_column][/vc_row][v
+ c_row hide_element="true"][vc_column width="1/4"][/vc_column][vc_column wid
+ th="1/4"][vc_btn title="Presentation" align="center" style="outline-custom"
+  outline_custom_color="#d51f35" outline_custom_hover_background="#d51f35" o
+ utline_custom_hover_text="#ffffff" link="url:http%3A%2F%2Fpbcchicago.com%2F
+ wp-content%2Fuploads%2F2017%2F12%2FBoardPresentation_20180109web.pdf|title:
+ Presentation|target:%20_blank|" button_block="true"][/vc_column][vc_column 
+ width="1/4"][vc_btn title="Summary" align="center" style="outline-custom" o
+ utline_custom_color="#d51f35" outline_custom_hover_background="#d51f35" out
+ line_custom_hover_text="#ffffff" link="|title:Summary|target:%20_blank|" bu
+ tton_block="true"][/vc_column][vc_column width="1/4"][vc_btn title="Minutes
+ " align="center" style="outline-custom" outline_custom_color="#d51f35" outl
+ ine_custom_hover_background="#d51f35" outline_custom_hover_text="#ffffff" l
+ ink="|title:Minutes|target:%20_blank|" button_block="true"][/vc_column][/vc
+ _row][vc_row hide_element="true" css=".vc_custom_1784827659868{margin-top: 
+ 24px !important\;}"][vc_column][vc_text_separator title="Board Actions"][/v
+ c_column][/vc_row][vc_row hide_element="true"][vc_column][vc_tta_accordion 
+ collapsible_all="true" active_section="0"][vc_tta_section title="Task Order
+ s" tab_id="1543348208885-94178b71-77ee"][vc_row_inner gap="20"][vc_column_i
+ nner width="1/2"][vc_column_text]</p><table class="aligncenter" style="bord
+ er-color: #363636\;" border="1px"><tbody><tr><th style="background-color: #
+ d51f35\; width: 800px\; text-align: center\;" colspan="2"><span style="colo
+ r: #ffffff\;"><b>Task Order Number Here</b></span></th></tr><tr><td style="
+ width: 150px\;"><strong>Services:</strong></td><td style="width: 650px\;"><
+ /td></tr><tr><td style="width: 150px\;"><strong>Project: </strong></td><td 
+ style="width: 650px\;"><a href="https://pbcchicago.com/projects/columbia-ex
+ plorers-academy-modulars/">Link to Project Page</a></td></tr><tr><td style=
+ "width: 150px\;"><strong>Company: </strong></td><td style="width: 650px\;">
+ <a href="https://pbcchicago.com/contractors/verde2-environmental-solutions-
+ llc/">Link to Contractor Page</a></td></tr><tr><td style="width: 150px\;"><
+ strong>Amount: </strong></td><td style="width: 650px\;"></td></tr><tr><td s
+ tyle="width: 150px\;"><strong>Details: </strong></td><td style="width: 650p
+ x\;"><a href="https://pbcchicago.com/contracts/ps2099/">PS#### with Link to
+  Contract Details</a></td></tr></tbody></table><p>[/vc_column_text][/vc_col
+ umn_inner][vc_column_inner width="1/2"][vc_column_text]</p><table class="al
+ igncenter" style="border-color: #363636\;" border="1px"><tbody><tr><th styl
+ e="background-color: #d51f35\; width: 817px\; text-align: center\;" colspan
+ ="2"><span style="color: #ffffff\;"><b>08305-PS2061C-001</b></span></th></t
+ r><tr><td style="width: 150px\;"><strong>Services:</strong></td><td style="
+ width: 650px\;">Environmental Reno/Demo</td></tr><tr><td style="width: 150p
+ x\;"><strong>Project: </strong></td><td style="width: 650px\;"><a href="htt
+ ps://pbcchicago.com/projects/merlo-branch-library-renovation-modernization/
+ ">Merlo Branch Library Renovation and Modernization</a></td></tr><tr><td st
+ yle="width: 150px\;"><strong>Company: </strong></td><td style="width: 650px
+ \;"><a href="https://pbcchicago.com/contractors/93299/">ATC Group Services\
+ , LLC</a></td></tr><tr><td style="width: 150px\;"><strong>Amount: </strong>
+ </td><td style="width: 650px\;">$98\,819.50</td></tr><tr><td style="width: 
+ 150px\;"><strong>Details: </strong></td><td style="width: 650px\;"><a href=
+ "https://pbcchicago.com/contracts/ps2061c/">PS2061C</a></td></tr></tbody></
+ table><p>[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_tta_section
+ ][vc_tta_section title="Professional Services Contracts" tab_id="1543348682
+ 716-a3df6dc6-28a1"][vc_row_inner gap="20"][vc_column_inner width="1/2"][vc_
+ column_text]</p><table class="aligncenter" style="border-color: #363636\;" 
+ border="1px"><tbody><tr><th style="background-color: #d51f35\; width: 800px
+ \; text-align: center\;" colspan="2"><span style="color: #ffffff\;"><b>Prof
+ essional Services Contract Number Here</b></span></th></tr><tr><td style="w
+ idth: 150px\;"><strong>Service:</strong></td><td style="width: 650px\;"></t
+ d></tr><tr><td style="width: 150px\;"><strong>Project: </strong></td><td st
+ yle="width: 650px\;"><a href="https://pbcchicago.com/projects/columbia-expl
+ orers-academy-modulars/">Link to Project Page</a></td></tr><tr><td style="w
+ idth: 150px\;"><strong>Company: </strong></td><td style="width: 650px\;"><a
+  href="https://pbcchicago.com/contractors/verde2-environmental-solutions-ll
+ c/">Link to Contractor Page</a></td></tr><tr><td style="width: 150px\;"><st
+ rong>Amount: </strong></td><td style="width: 650px\;"></td></tr><tr><td sty
+ le="width: 150px\;"><strong>Details: </strong></td><td style="width: 650px\
+ ;"><a href="https://pbcchicago.com/contracts/ps2099/">PS#### with Link to C
+ ontract Details</a></td></tr></tbody></table><p>[/vc_column_text][/vc_colum
+ n_inner][vc_column_inner width="1/2"][vc_column_text]</p><table class="alig
+ ncenter" style="border-color: #363636\;" border="1px"><tbody><tr><th style=
+ "background-color: #d51f35\; width: 800px\; text-align: center\;" colspan="
+ 2"><span style="color: #ffffff\;"><b>PS3008C</b></span></th></tr><tr><td st
+ yle="width: 150px\;"><strong>Service:</strong></td><td style="width: 650px\
+ ;">Construction Cost Estimating Services</td></tr><tr><td style="width: 150
+ px\;"><strong>Project: </strong></td><td style="width: 650px\;">Program-wid
+ e</td></tr><tr><td style="width: 150px\;"><strong>Company: </strong></td><t
+ d style="width: 650px\;"><a href="https://pbcchicago.com/contractors/rider-
+ levett-bucknall/">Rider Levett Bucknall</a></td></tr><tr><td style="width: 
+ 150px\;"><strong>Amount: </strong></td><td style="width: 650px\;">NTE $1\,5
+ 00\,000</td></tr><tr><td style="width: 150px\;"><strong>Details: </strong><
+ /td><td style="width: 650px\;"><a href="https://pbcchicago.com/contracts/ps
+ 3008c/">PS3008C</a></td></tr></tbody></table><p>[/vc_column_text][/vc_colum
+ n_inner][/vc_row_inner][/vc_tta_section][vc_tta_section title="Contract Ame
+ ndments" tab_id="1549575178270-1acacddf-6a19"][vc_row_inner gap="20"][vc_co
+ lumn_inner width="1/2"][vc_column_text]</p><table class="aligncenter" style
+ ="border-color: #363636\;" border="1px"><tbody><tr><th style="background-co
+ lor: #d51f35\; width: 800px\; text-align: center\;" colspan="2"><span style
+ ="color: #ffffff\;"><b>Contract + Amendment Number Here</b></span></th></tr
+ ><tr><td style="width: 150px\;"><strong>Service:</strong></td><td style="wi
+ dth: 650px\;"></td></tr><tr><td style="width: 150px\;"><strong>Project: </s
+ trong></td><td style="width: 650px\;"><a href="https://pbcchicago.com/proje
+ cts/columbia-explorers-academy-modulars/">Link to Project Page</a></td></tr
+ ><tr><td style="width: 150px\;"><strong>Company: </strong></td><td style="w
+ idth: 650px\;"><a href="https://pbcchicago.com/contractors/verde2-environme
+ ntal-solutions-llc/">Link to Contractor Page</a></td></tr><tr><td style="wi
+ dth: 150px\;"><strong>Amount: </strong></td><td style="width: 650px\;"></td
+ ></tr><tr><td style="width: 150px\;"><strong>Details: </strong></td><td sty
+ le="width: 650px\;"><a href="https://pbcchicago.com/contracts/ps2099/">PS##
+ ## with Link to Contract Details</a></td></tr></tbody></table><p>[/vc_colum
+ n_text][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text]</p><
+ table class="aligncenter" style="border-color: #363636\;" border="1px"><tbo
+ dy><tr><th style="background-color: #d51f35\; width: 800px\; text-align: ce
+ nter\;" colspan="2"><span style="color: #ffffff\;"><b>PS2040-A5</b></span><
+ /th></tr><tr><td style="width: 150px\;"><strong>Service:</strong></td><td s
+ tyle="width: 650px\;">Architect of Record Services</td></tr><tr><td style="
+ width: 150px\;"><strong>Project: </strong></td><td style="width: 650px\;"><
+ a href="https://pbcchicago.com/projects/minnie-mars-jamieson-elementary-sch
+ ool-annex/">Minnie Mars Jamieson Elementary School Annex</a></td></tr><tr><
+ td style="width: 150px\;"><strong>Company: </strong></td><td style="width: 
+ 650px\;"><a href="https://pbcchicago.com/contractors/architrave-ltd/">Archi
+ trave\, Ltd.</a></td></tr><tr><td style="width: 150px\;"><strong>Amount: </
+ strong></td><td style="width: 650px\;">$1\,395.00</td></tr><tr><td style="w
+ idth: 150px\;"><strong>Details: </strong></td><td style="width: 650px\;"><a
+  href="https://pbcchicago.com/contracts/ps2040-a5/">PS2040-A5</a></td></tr>
+ </tbody></table><p>[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_t
+ ta_section][vc_tta_section title="Change Orders" tab_id="1549575528710-5fdb
+ 5565-e560"][vc_row_inner gap="20"][vc_column_inner width="1/2"][vc_column_t
+ ext]</p><table class="aligncenter" style="border-color: #363636\;" border="
+ 1px"><tbody><tr><th style="background-color: #d51f35\; width: 800px\; text-
+ align: center\;" colspan="2"><span style="color: #ffffff\;"><b>Change Order
+  Number Here</b></span></th></tr><tr><td style="width: 150px\;"><strong>Pro
+ ject: </strong></td><td style="width: 650px\;"><a href="https://pbcchicago.
+ com/projects/columbia-explorers-academy-modulars/">Link to Project Page</a>
+ </td></tr><tr><td style="width: 150px\;"><strong>Company: </strong></td><td
+  style="width: 650px\;"><a href="https://pbcchicago.com/contractors/verde2-
+ environmental-solutions-llc/">Link to Contractor Page</a></td></tr><tr><td 
+ style="width: 150px\;"><strong>Contract:</strong></td><td style="width: 650
+ px\;"><a href="https://pbcchicago.com/contracts/ps2099/">PS#### with Link t
+ o Contract Details</a></td></tr><tr><td style="width: 150px\;"><strong>Amou
+ nt: </strong></td><td style="width: 650px\;"></td></tr></tbody></table><p>[
+ /vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][vc_column_t
+ ext]</p><table class="aligncenter" style="border-color: #363636\;" border="
+ 1px"><tbody><tr><th style="background-color: #d51f35\; width: 800px\; text-
+ align: center\;" colspan="2"><span style="color: #ffffff\;"><b>1561-134</b>
+ </span></th></tr><tr><td style="width: 150px\;"><strong>Project: </strong><
+ /td><td style="width: 650px\;"><a href="https://pbcchicago.com/projects/abr
+ aham-lincoln-elementary-school-annex/">Abraham Lincoln Elementary School An
+ nex</a></td></tr><tr><td style="width: 150px\;"><strong>Company: </strong><
+ /td><td style="width: 650px\;"><a href="https://pbcchicago.com/contractors/
+ blinderman-meccor-jv/">Blinderman Meccor JV</a></td></tr><tr><td style="wid
+ th: 150px\;"><strong>Contract:</strong></td><td style="width: 650px\;"><a h
+ ref="https://pbcchicago.com/contracts/c1561/">C1561</a></td></tr><tr><td st
+ yle="width: 150px\;"><strong>Amount: </strong></td><td style="width: 650px\
+ ;">$26\,463.00</td></tr></tbody></table><p>[/vc_column_text][/vc_column_inn
+ er][/vc_row_inner][/vc_tta_section][vc_tta_section title="Undertaking Reque
+ sts" tab_id="1549575985844-161ad645-046a"][vc_row_inner gap="20"][vc_column
+ _inner width="1/2"][vc_column_text]</p><table class="aligncenter" style="bo
+ rder-color: #363636\;" border="1px"><tbody><tr><th style="background-color:
+  #d51f35\; width: 817px\; text-align: center\;" colspan="2"><span style="co
+ lor: #ffffff\;"><b>Approval of Undertaking Request</b></span></th></tr><tr>
+ <td style="width: 150px\;"><strong>Project: </strong></td><td style="width:
+  650px\;"><a href="https://pbcchicago.com/projects/columbia-explorers-acade
+ my-modulars/">Link to Project Page</a></td></tr><tr><td style="width: 150px
+ \;"><strong>Details: </strong></td><td style="width: 650px\;"></td></tr></t
+ body></table><p>[/vc_column_text][/vc_column_inner][vc_column_inner width="
+ 1/2"][vc_column_text]</p><table class="aligncenter" style="border-color: #3
+ 63636\;" border="1px"><tbody><tr><th style="background-color: #d51f35\; wid
+ th: 817px\; text-align: center\;" colspan="2"><span style="color: #ffffff\;
+ "><b>Approval of Undertaking Request</b></span></th></tr><tr><td style="wid
+ th: 150px\;"><strong>Project: </strong></td><td style="width: 650px\;"><a h
+ ref="https://pbcchicago.com/projects/richard-j-daley-college-engineering-an
+ d-advanced-manufacturing-center/">Daley College Manufacturing Technology an
+ d Engineering Center (MTEC)</a></td></tr><tr><td style="width: 150px\;"><st
+ rong>Details: </strong></td><td style="width: 650px\;">Revised Undertaking 
+ in the sum of $46\,000\,000</td></tr></tbody></table><p>[/vc_column_text][/
+ vc_column_inner][/vc_row_inner][/vc_tta_section][vc_tta_section title="Cons
+ truction Contracts" tab_id="1549576159627-889dae5a-7f75"][vc_row_inner gap=
+ "20"][vc_column_inner width="1/2"][vc_column_text]</p><table class="alignce
+ nter" style="border-color: #363636\;" border="1px"><tbody><tr><th style="ba
+ ckground-color: #d51f35\; width: 800px\; text-align: center\;" colspan="2">
+ <span style="color: #ffffff\;"><b>Contract Number Here</b></span></th></tr>
+ <tr><td style="width: 150px\;"><strong>Project: </strong></td><td style="wi
+ dth: 650px\;"><a href="https://pbcchicago.com/projects/columbia-explorers-a
+ cademy-modulars/">Link to Project Page</a></td></tr><tr><td style="width: 1
+ 50px\;"><strong>Company: </strong></td><td style="width: 650px\;"><a href="
+ https://pbcchicago.com/contractors/verde2-environmental-solutions-llc/">Lin
+ k to Contractor Page</a></td></tr><tr><td style="width: 150px\;"><strong>Am
+ ount: </strong></td><td style="width: 650px\;"></td></tr><tr><td style="wid
+ th: 150px\;"><strong>Details: </strong></td><td style="width: 650px\;"><a h
+ ref="https://pbcchicago.com/contracts/ps2099/">PS#### with Link to Contract
+  Details</a></td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner
+ ][vc_column_inner width="1/2"][vc_column_text]</p><table class="aligncenter
+ " style="border-color: #363636\;" border="1px"><tbody><tr><th style="backgr
+ ound-color: #d51f35\; width: 800px\; text-align: center\;" colspan="2"><spa
+ n style="color: #ffffff\;"><b>C1593</b></span></th></tr><tr><td style="widt
+ h: 150px\;"><strong>Project: </strong></td><td style="width: 650px\;"><a hr
+ ef="https://pbcchicago.com/projects/williams-park-fieldhouse/">Williams Par
+ k Fieldhouse</a></td></tr><tr><td style="width: 150px\;"><strong>Company: <
+ /strong></td><td style="width: 650px\;"><a href="https://pbcchicago.com/con
+ tractors/burling-builders-inc/">Burling Builders\, Inc.</a></td></tr><tr><t
+ d style="width: 150px\;"><strong>Amount: </strong></td><td style="width: 65
+ 0px\;">$7\,393\,000</td></tr><tr><td style="width: 150px\;"><strong>Details
+ : </strong></td><td style="width: 650px\;"><a href="https://pbcchicago.com/
+ contracts/c1593/">C1593</a></td></tr></tbody></table><p>[/vc_column_text][/
+ vc_column_inner][/vc_row_inner][/vc_tta_section][vc_tta_section title="Arch
+ itect of Record Appointments" tab_id="1549576334031-1833adbf-850b"][vc_row_
+ inner gap="20"][vc_column_inner width="1/2"][vc_column_text]</p><table clas
+ s="aligncenter" style="border-color: #363636\;" border="1px"><tbody><tr><th
+  style="background-color: #d51f35\; width: 800px\; text-align: center\;" co
+ lspan="2"><span style="color: #ffffff\;"><b>Contract Number Here</b></span>
+ </th></tr><tr><td style="width: 150px\;"><strong>Project: </strong></td><td
+  style="width: 650px\;"><a href="https://pbcchicago.com/projects/columbia-e
+ xplorers-academy-modulars/">Link to Project Page</a></td></tr><tr><td style
+ ="width: 150px\;"><strong>Company: </strong></td><td style="width: 650px\;"
+ ><a href="https://pbcchicago.com/contractors/verde2-environmental-solutions
+ -llc/">Link to Contractor Page</a></td></tr><tr><td style="width: 150px\;">
+ <strong>Details: </strong></td><td style="width: 650px\;"><a href="https://
+ pbcchicago.com/contracts/ps2099/">PS#### with Link to Contract Details</a><
+ /td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner][vc_column_i
+ nner width="1/2"][vc_column_text]</p><table class="aligncenter" style="bord
+ er-color: #363636\;" border="1px"><tbody><tr><th style="background-color: #
+ d51f35\; width: 800px\; text-align: center\;" colspan="2"><span style="colo
+ r: #ffffff\;"><b>PS3033</b></span></th></tr><tr><td style="width: 150px\;">
+ <strong>Project: </strong></td><td style="width: 650px\;"><a href="https://
+ pbcchicago.com/projects/palmer-elementary-school-annex/">Palmer Elementary 
+ School Annex and Renovations</a></td></tr><tr><td style="width: 150px\;"><s
+ trong>Company: </strong></td><td style="width: 650px\;"><a href="https://pb
+ cchicago.com/contractors/bauer-latoza-studio/">Bauer Latoza Studio</a></td>
+ </tr><tr><td style="width: 150px\;"><strong>Details: </strong></td><td styl
+ e="width: 650px\;"><a href="https://pbcchicago.com/contracts/ps3033/">PS303
+ 3</a></td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner][/vc_r
+ ow_inner][/vc_tta_section][vc_tta_section title="Design-Builder or Construc
+ tion Manager at Risk Appointments" tab_id="1549576561237-bc656a06-2c31"][vc
+ _row_inner gap="20"][vc_column_inner width="1/2"][vc_column_text]</p><table
+  class="aligncenter" style="border-color: #363636\;" border="1px"><tbody><t
+ r><th style="background-color: #d51f35\; width: 800px\; text-align: center\
+ ;" colspan="2"><span style="color: #ffffff\;"><b>Contract Number Here</b></
+ span></th></tr><tr><td style="width: 150px\;"><strong>Project: </strong></t
+ d><td style="width: 650px\;"><a href="https://pbcchicago.com/projects/colum
+ bia-explorers-academy-modulars/">Link to Project Page</a></td></tr><tr><td 
+ style="width: 150px\;"><strong>Company: </strong></td><td style="width: 650
+ px\;"><a href="https://pbcchicago.com/contractors/verde2-environmental-solu
+ tions-llc/">Link to Contractor Page</a></td></tr><tr><td style="width: 150p
+ x\;"><strong>Details: </strong></td><td style="width: 650px\;"><a href="htt
+ ps://pbcchicago.com/contracts/ps2099/">PS#### with Link to Contract Details
+ </a></td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner][vc_col
+ umn_inner width="1/2"][vc_column_text]</p><table class="aligncenter" style=
+ "border-color: #363636\;" border="1px"><tbody><tr><th style="background-col
+ or: #d51f35\; width: 800px\; text-align: center\;" colspan="2"><span style=
+ "color: #ffffff\;"><b>PS2096</b></span></th></tr><tr><td style="width: 150p
+ x\;"><strong>Project: </strong></td><td style="width: 650px\;"><a href="htt
+ ps://pbcchicago.com/projects/south-side-high-school/">South Side High Schoo
+ l</a></td></tr><tr><td style="width: 150px\;"><strong>Company: </strong></t
+ d><td style="width: 650px\;"><a href="https://pbcchicago.com/contractors/po
+ werujamaa-ii-a-project-specific-joint-venture/">Power/Ujamaa II</a></td></t
+ r><tr><td style="width: 150px\;"><strong>Details: </strong></td><td style="
+ width: 650px\;"><a href="https://pbcchicago.com/contracts/ps2096/">PS2096</
+ a></td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner][/vc_row_
+ inner][/vc_tta_section][vc_tta_section title="Property Transfers" tab_id="1
+ 549576777080-faae58a3-758e"][vc_row_inner gap="20"][vc_column_inner width="
+ 1/2"][vc_column_text]</p><table class="aligncenter" style="border-color: #3
+ 63636\;" border="1px"><tbody><tr><th style="background-color: #d51f35\; wid
+ th: 817px\; text-align: center\;" colspan="2"><span style="color: #ffffff\;
+ "><b>Property Transfer</b></span></th></tr><tr><td style="width: 150px\;"><
+ strong>Details: </strong></td><td style="width: 650px\;"></td></tr></tbody>
+ </table><p>[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"]
+ [vc_column_text]</p><table class="aligncenter" style="border-color: #363636
+ \;" border="1px"><tbody><tr><th style="background-color: #d51f35\; width: 8
+ 17px\; text-align: center\;" colspan="2"><span style="color: #ffffff\;"><b>
+ Property Transfer</b></span></th></tr><tr><td style="width: 150px\;"><stron
+ g>Details: </strong></td><td style="width: 650px\;">Approval of a request f
+ rom the Board of Education for the Public Building Commission to reconvey p
+ roperty located at 8385 South Birkhoff Avenue to the Chicago Park District<
+ /td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner][/vc_row_inn
+ er][/vc_tta_section][vc_tta_section title="Resolutions" tab_id="15495768621
+ 58-ef050e19-0fe1"][vc_row_inner gap="20"][vc_column_inner width="1/2"][vc_c
+ olumn_text]</p><table class="aligncenter" style="border-color: #363636\;" b
+ order="1px"><tbody><tr><th style="background-color: #d51f35\; width: 817px\
+ ; text-align: center\;" colspan="2"><span style="color: #ffffff\;"><b>Resol
+ ution Number Here</b></span></th></tr><tr><td style="width: 150px\;"><stron
+ g>Details: </strong></td><td style="width: 650px\;"></td></tr></tbody></tab
+ le><p>[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][vc_c
+ olumn_text]</p><table class="aligncenter" style="border-color: #363636\;" b
+ order="1px"><tbody><tr><th style="background-color: #d51f35\; width: 817px\
+ ; text-align: center\;" colspan="2"><span style="color: #ffffff\;"><b>Resol
+ ution 8942</b></span></th></tr><tr><td style="width: 150px\;"><strong>Detai
+ ls: </strong></td><td style="width: 650px\;"><a href="https://pbcchicago.co
+ m/wp-content/uploads/2019/01/RuizResolution_20190115SPREAD.pdf">Resolution<
+ /a> commending Commissioner Jesse H. Ruiz for his service</td></tr></tbody>
+ </table><p>[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_tta_secti
+ on][vc_tta_section title="Commissioner Appointments" tab_id="1549577292876-
+ edee9666-5e22"][vc_row_inner gap="20"][vc_column_inner width="1/2"][vc_colu
+ mn_text]</p><table class="aligncenter" style="border-color: #363636\;" bord
+ er="1px"><tbody><tr><th style="background-color: #d51f35\; width: 800px\; t
+ ext-align: center\;" colspan="2"><span style="color: #ffffff\;"><b>Commissi
+ oner Appointment</b></span></th></tr><tr><td style="width: 150px\;"><strong
+ >Name: </strong></td><td style="width: 650px\;"><a href="https://pbcchicago
+ .com/commissioners/arnold-randall/">Commissioner Name with Link to Bio</a><
+ /td></tr><tr><td style="width: 150px\;"><strong>Appointment: </strong></td>
+ <td style="width: 650px\;"></td></tr><tr><td style="width: 150px\;"><strong
+ >Term End Date: </strong></td><td style="width: 650px\;"></td></tr></tbody>
+ </table><p>[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"]
+ [vc_column_text]</p><table class="aligncenter" style="border-color: #363636
+ \;" border="1px"><tbody><tr><th style="background-color: #d51f35\; width: 8
+ 00px\; text-align: center\;" colspan="2"><span style="color: #ffffff\;"><b>
+ Commissioner Appointment</b></span></th></tr><tr><td style="width: 150px\;"
+ ><strong>Name: </strong></td><td style="width: 650px\;"><a href="https://pb
+ cchicago.com/commissioners/arnold-randall/">Arnold Randall</a></td></tr><tr
+ ><td style="width: 150px\;"><strong>Appointment: </strong></td><td style="w
+ idth: 650px\;">Commissioner of the PBC</td></tr><tr><td style="width: 150px
+ \;"><strong>Term End Date: </strong></td><td style="width: 650px\;">Septemb
+ er 30\, 2023</td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner
+ ][/vc_row_inner][/vc_tta_section][vc_tta_section title="Other Actions" tab_
+ id="1549577446789-415e10c8-7c97"][vc_row_inner gap="20"][vc_column_inner wi
+ dth="1/2"][vc_column_text]</p><table class="aligncenter" style="border-colo
+ r: #363636\;" border="1px"><tbody><tr><th style="background-color: #d51f35\
+ ; width: 800px\; text-align: center\;" colspan="2"><span style="color: #fff
+ fff\;"><b>Other Action</b></span></th></tr><tr><td style="width: 150px\;"><
+ strong>Action: </strong></td><td style="width: 650px\;"></td></tr><tr><td s
+ tyle="width: 150px\;"><strong>Company: </strong></td><td style="width: 650p
+ x\;"><a href="https://pbcchicago.com/contractors/verde2-environmental-solut
+ ions-llc/">Link to Contractor Page</a></td></tr><tr><td style="width: 150px
+ \;"><strong>Project:</strong></td><td style="width: 650px\;"><a href="https
+ ://pbcchicago.com/projects/south-side-high-school/">Link to Project Page</a
+ ></td></tr><tr><td style="width: 150px\;"><strong>Amount: </strong></td><td
+  style="width: 650px\;"></td></tr><tr><td style="width: 150px\;"><strong>De
+ tails: </strong></td><td style="width: 650px\;"><a href="https://pbcchicago
+ .com/contracts/ps2099/">PS#### with Link to Contract Details if relevant</a
+ ></td></tr></tbody></table><p>[/vc_column_text][/vc_column_inner][vc_column
+ _inner width="1/2"][vc_column_text]</p><table class="aligncenter" style="bo
+ rder-color: #363636\;" border="1px"><tbody><tr><th style="background-color:
+  #d51f35\; width: 800px\; text-align: center\;" colspan="2"><span style="co
+ lor: #ffffff\;"><b>Other Action</b></span></th></tr><tr><td style="width: 1
+ 50px\;"><strong>Action: </strong></td><td style="width: 650px\;">Report reg
+ arding Partial GMP Agreement for Design-Build Services</td></tr><tr><td sty
+ le="width: 150px\;"><strong>Company: </strong></td><td style="width: 650px\
+ ;"><a href="https://pbcchicago.com/contractors/ujamaa-construction-inc/">Uj
+ amaa Construction\, Inc.</a></td></tr><tr><td style="width: 150px\;"><stron
+ g>Project:</strong></td><td style="width: 650px\;"><a href="https://pbcchic
+ ago.com/projects/south-side-high-school/">South Side High School</a></td></
+ tr><tr><td style="width: 150px\;"><strong>Amount: </strong></td><td style="
+ width: 650px\;">$29\,000\,000</td></tr><tr><td style="width: 150px\;"><stro
+ ng>Details: </strong></td><td style="width: 650px\;"><a href="https://pbcch
+ icago.com/contracts/ps2096/">PS2096</a></td></tr></tbody></table><p>[/vc_co
+ lumn_text][/vc_column_inner][/vc_row_inner][/vc_tta_section][/vc_tta_accord
+ ion][/vc_column][/vc_row]</p>
+CATEGORIES:Board Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-board-meeting-84/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210T2015Z-1796933739.39-EO-125451-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20261124T195642Z
+LAST-MODIFIED:20261124T214609Z
+DTSTART;TZID=America/Chicago:20270107T130000
+DTEND;TZID=America/Chicago:20270107T140000
+SUMMARY: PBC Administrative Operations Committee
+X-ALT-DESC;FMTTYPE=text/html: 
+CATEGORIES:Administrative Operations Committee Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-ao-committee/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210T2015Z-1796933739.39-EO-125395-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20261112T183241Z
+LAST-MODIFIED:20261112T183418Z
+DTSTART;TZID=America/Chicago:20270112T143000
+DTEND;TZID=America/Chicago:20270112T153000
+SUMMARY: PBC Board Meeting
+X-ALT-DESC;FMTTYPE=text/html: 
+CATEGORIES:Board Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-board-meeting-85/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210T2015Z-1796933739.4-EO-125453-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20261124T195933Z
+LAST-MODIFIED:20261203T195916Z
+DTSTART;TZID=America/Chicago:20270204T113000
+DTEND;TZID=America/Chicago:20270204T123000
+SUMMARY: PBC Administrative Operations Committee
+X-ALT-DESC;FMTTYPE=text/html: 
+CATEGORIES:Administrative Operations Committee Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-ao-committee-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210T2015Z-1796933739.41-EO-125397-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20261112T183635Z
+LAST-MODIFIED:20261112T183711Z
+DTSTART;TZID=America/Chicago:20270209T143000
+DTEND;TZID=America/Chicago:20270209T153000
+SUMMARY: PBC Board Meeting
+X-ALT-DESC;FMTTYPE=text/html: 
+CATEGORIES:Board Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-board-meeting-86/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210T2015Z-1796933739.41-EO-125459-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20261124T202613Z
+LAST-MODIFIED:20261124T214756Z
+DTSTART;TZID=America/Chicago:20270304T130000
+DTEND;TZID=America/Chicago:20270304T140000
+SUMMARY: PBC Administrative Operations Committee
+X-ALT-DESC;FMTTYPE=text/html: 
+CATEGORIES:Administrative Operations Committee Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-ao-committee-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210T2015Z-1796933739.42-EO-125399-1@127.0.0.1
+STATUS:CONFIRMED
+DTSTAMP:20261210T142004Z
+CREATED:20261112T183745Z
+LAST-MODIFIED:20261112T183812Z
+DTSTART;TZID=America/Chicago:20270309T143000
+DTEND;TZID=America/Chicago:20270309T153000
+SUMMARY: PBC Board Meeting
+X-ALT-DESC;FMTTYPE=text/html: 
+CATEGORIES:Board Meeting
+LOCATION:Richard J. Daley Center
+GEO:41.884036;-87.630129
+ORGANIZER;CN="Mary Pat Witry":MAILTO:MaryPat.Witry@cityofchicago.org
+URL;VALUE=URI:https://pbcchicago.com/events/event/pbc-board-meeting-87/
+END:VEVENT
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20051030T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20060402T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20061029T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20070311T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20071104T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20080309T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20081102T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20090308T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20091101T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20100314T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20101107T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20110313T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20111106T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20120311T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20121104T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20130310T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20131103T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20140309T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20141102T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20150308T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20151101T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20160313T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20161106T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20170312T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20171105T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20180311T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20181104T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20190310T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20191103T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20200308T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20201101T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20210314T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20211107T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20220313T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20221106T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20230312T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20231105T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20240310T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20241103T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20250309T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20251102T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20260308T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20261101T070000
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+DTSTART:20270314T080000
+TZNAME:CDT
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+DTSTART:20271107T070000
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+END:VCALENDAR
