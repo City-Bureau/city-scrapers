@@ -1,10 +1,13 @@
 from datetime import datetime
 from os.path import dirname, join
+from unittest.mock import MagicMock, create_autospec
 
-import pytest  # noqa
-from city_scrapers_core.constants import BOARD, TENTATIVE
+import pytest
+from city_scrapers_core.constants import BOARD, COMMITTEE, TENTATIVE
 from city_scrapers_core.utils import file_response
 from freezegun import freeze_time
+from scrapy.core.engine import ExecutionEngine
+from scrapy.exceptions import DontCloseSpider
 
 from city_scrapers.spiders.chi_schools import ChiSchoolsSpider
 
@@ -14,6 +17,10 @@ test_response = file_response(
 )
 test_calendar_response = file_response(
     join(dirname(__file__), "files", "chi_schools_cal.html"),
+    url="https://www.cpsboe.org/meetings/planning-calendar",
+)
+test_calendar_2027_response = file_response(
+    join(dirname(__file__), "files", "chi_schools_cal_2027.html"),
     url="https://www.cpsboe.org/meetings/planning-calendar",
 )
 
@@ -27,6 +34,11 @@ parsed_item = [item for item in spider._parse_detail(test_response)][0]
 parsed_items = [item for item in spider._parse_calendar(test_calendar_response)]
 
 freezer.stop()
+
+with freeze_time("2026-12-30"):
+    parsed_items_2027 = [
+        item for item in spider._parse_calendar(test_calendar_2027_response)
+    ]
 
 
 def test_count():
@@ -95,3 +107,38 @@ def test_all_day():
 
 def test_location():
     assert parsed_item["location"] == spider.location
+
+
+def test_spider_idle_requests_calendar():
+    idle_spider = ChiSchoolsSpider()
+    idle_spider.crawler = MagicMock()
+    # Autospec checks the arguments against the installed version of Scrapy
+    idle_spider.crawler.engine = create_autospec(ExecutionEngine, instance=True)
+    with pytest.raises(DontCloseSpider):
+        idle_spider.spider_idle()
+    request = idle_spider.crawler.engine.crawl.call_args[0][0]
+    assert request.url == "https://www.cpsboe.org/meetings/planning-calendar"
+    assert request.callback == idle_spider._parse_calendar
+
+
+def test_calendar_2027():
+    assert [item["start"] for item in parsed_items_2027] == [
+        datetime(2026, 12, 17, 10, 30),
+        datetime(2027, 1, 15, 10, 30),
+        datetime(2027, 1, 28, 10, 30),
+        datetime(2027, 2, 25, 10, 30),
+        datetime(2027, 3, 18, 10, 30),
+        datetime(2027, 4, 22, 10, 30),
+        datetime(2027, 5, 27, 10, 30),
+        datetime(2027, 6, 24, 10, 30),
+        datetime(2027, 7, 22, 10, 30),
+        datetime(2027, 8, 26, 10, 30),
+    ]
+
+
+def test_calendar_2027_committee():
+    assert parsed_items_2027[1]["title"] == "Agenda Review Committee meeting"
+    assert parsed_items_2027[1]["classification"] == COMMITTEE
+    others = parsed_items_2027[:1] + parsed_items_2027[2:]
+    assert {item["title"] for item in others} == {"Board of Education"}
+    assert {item["classification"] for item in others} == {BOARD}
