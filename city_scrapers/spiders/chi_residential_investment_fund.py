@@ -10,15 +10,18 @@ class ChiResidentialInvestmentFundSpider(CityScrapersSpider):
     name = "chi_residential_investment_fund"
     agency = "Chicago Residential Investment Fund (RIF)"
     timezone = "America/Chicago"
-    start_urls = ["https://www.chicagorif.com/copy-of-about"]
-
-    _location = {
-        "name": "City Hall, Rm. 1003A",
-        "address": "121 N LaSalle St, Chicago, IL 60610",
-    }
+    start_urls = [
+        # Upcoming meetings
+        "https://www.chicagorif.com/copy-of-about",
+        # Previous meetings
+        "https://www.chicagorif.com/copy-of-board-meetings",
+    ]
 
     def parse(self, response):
-        for item in self._parse_items(response):
+        items = self._parse_items(response)
+        if not items:
+            self.logger.warning("No meetings found on %s", response.url)
+        for item in items:
             meeting = Meeting(
                 title="Board Meeting",
                 description="",
@@ -26,72 +29,61 @@ class ChiResidentialInvestmentFundSpider(CityScrapersSpider):
                 start=item["start"],
                 end=None,
                 all_day=False,
-                time_notes="",
-                location=self._location,
+                time_notes="Time is not listed, check the agenda",
+                location=self._parse_location(item["address"]),
                 links=item["links"],
                 source=response.url,
             )
-            meeting["status"] = self._get_status(meeting)
+            meeting["status"] = self._get_status(meeting, text=item["text"])
             meeting["id"] = self._get_id(meeting)
             yield meeting
 
-    def _get_board_dates_container(self, response):
-        """Return the rich text block that contains yearly board dates."""
-        selector = "div.wixui-rich-text[data-testid='richTextElement']"
-        for container in response.css(selector):
-            headings = [
-                self._clean_text(text)
-                for text in container.css("h5.wixui-rich-text__text::text").getall()
-            ]
-            if any("Board Dates" in heading for heading in headings):
-                return container
-        return None
-
     def _parse_items(self, response):
-        """Group meeting dates with any related links from the board dates block."""
-        container = self._get_board_dates_container(response)
-        if container is None:
-            return []
-
+        """
+        Each meeting starts with a paragraph holding only its date. The address, links
+        and any cancellation notice are in the paragraphs after it.
+        """
         items = []
-        current_item = None
-
-        for el in container.xpath("./h5 | ./p"):
-            if el.root.tag == "h5":
-                continue
-
-            text = self._clean_text(" ".join(el.css("::text").getall()))
-            if not text:
-                continue
-
-            parsed_start = self._parse_start_text(text)
-            if parsed_start is not None:
-                if current_item is not None:
-                    items.append(current_item)
-                current_item = {
-                    "start": parsed_start,
-                    "start_text": text,
-                    "links": [],
-                }
-                continue
-
-            if current_item is not None:
-                for a in el.css("a[href]"):
-                    href = a.attrib.get("href", "").strip()
-                    title = self._clean_text(" ".join(a.css("::text").getall())) or href
-                    if href:
-                        current_item["links"].append({"href": href, "title": title})
-
-        if current_item is not None:
-            items.append(current_item)
-
+        for block in response.css("div.wixui-rich-text"):
+            # Reset for each block so text like the footer address isn't picked up
+            item = None
+            for paragraph in block.css("p"):
+                text = self._clean_text(" ".join(paragraph.css("::text").getall()))
+                if not text:
+                    continue
+                start = self._parse_start(text)
+                if start:
+                    item = {"start": start, "address": "", "links": [], "text": ""}
+                    items.append(item)
+                elif item:
+                    if text[0].isdigit():
+                        item["address"] = text
+                    else:
+                        item["text"] = f"{item['text']} {text}".strip()
+                    item["links"].extend(self._parse_links(paragraph, response))
         return items
 
-    def _parse_start_text(self, text):
-        """Parse meeting date text into a naive datetime object."""
-        text = self._clean_text(text)
-        text = re.sub(r"\bAprli\b", "April", text)
+    def _parse_links(self, paragraph, response):
+        links = []
+        for link in paragraph.css("a[href]"):
+            title = self._clean_text(" ".join(link.css("::text").getall()))
+            if title:
+                links.append(
+                    {"href": response.urljoin(link.attrib["href"]), "title": title}
+                )
+        return links
 
+    def _parse_location(self, address):
+        """The upcoming meetings page doesn't list a location"""
+        if not address:
+            return {"name": "TBD", "address": ""}
+        return {
+            "name": "City Hall" if "121 N. LaSalle" in address else "",
+            "address": f"{address}, Chicago, IL",
+        }
+
+    def _parse_start(self, text):
+        """Parse meeting date text into a naive datetime object."""
         for fmt in ("%B %d, %Y", "%b %d, %Y"):
             try:
                 return datetime.strptime(text, fmt)
@@ -101,9 +93,4 @@ class ChiResidentialInvestmentFundSpider(CityScrapersSpider):
 
     def _clean_text(self, text):
         """Normalize text by removing invisible characters and collapsing whitespace."""
-        if not text:
-            return ""
-        text = text.replace("\u200b", "")
-        text = text.replace("\xa0", " ")
-        text = re.sub(r"\s+", " ", text)
-        return text.strip()
+        return re.sub(r"\s+", " ", text.replace("\u200b", "")).strip()
