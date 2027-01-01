@@ -37,8 +37,7 @@ class ChiSchoolsSpider(CityScrapersSpider):
             scrapy.Request(
                 "https://www.cpsboe.org/meetings/planning-calendar",
                 callback=self._parse_calendar,
-            ),
-            self,
+            )
         )
         raise scrapy.exceptions.DontCloseSpider
 
@@ -85,10 +84,11 @@ class ChiSchoolsSpider(CityScrapersSpider):
             )
             if not start or start.date() in self.meeting_dates:
                 continue
+            title = self._parse_calendar_title(item)
             meeting = Meeting(
-                title="Board of Education",
+                title=title,
                 description="",
-                classification=BOARD,
+                classification=self._parse_classification(title),
                 start=start,
                 end=None,
                 time_notes="",
@@ -102,6 +102,16 @@ class ChiSchoolsSpider(CityScrapersSpider):
             )
             meeting["id"] = self._get_id(meeting)
             yield meeting
+
+    def _parse_calendar_title(self, item):
+        """
+        Committee meetings are named in the date cell of the planning calendar. Detail
+        pages use a lowercase "meeting", so match that to keep the same ID.
+        """
+        for line in item.css("td:first-child *::text").extract():
+            if "Committee" in line:
+                return re.sub(r"\s+", " ", line.replace("Meeting", "meeting")).strip()
+        return "Board of Education"
 
     def _parse_title(self, response):
         title_str = " ".join(
