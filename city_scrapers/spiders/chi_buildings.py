@@ -2,84 +2,105 @@ import json
 import re
 from datetime import datetime, timedelta
 
+import pytz
 import scrapy
 from city_scrapers_core.constants import BOARD, COMMITTEE, NOT_CLASSIFIED
 from city_scrapers_core.items import Meeting
 from city_scrapers_core.spiders import CityScrapersSpider
+from icalendar import Calendar
 
 
 class ChiBuildingsSpider(CityScrapersSpider):
     name = "chi_buildings"
     agency = "Public Building Commission of Chicago"
-    base_url = "https://www.pbcchicago.com/wp-admin/admin-ajax.php?action=eventorganiser-fullcal"  # noqa
     timezone = "America/Chicago"
+    # Event Organiser's iCal feed, limited to the meeting categories. The
+    # admin-ajax.php calendar endpoint this spider used to read now 301s to a
+    # URL without its query string (and then 400s) for every request.
+    meeting_categories = {
+        "Administrative Operations Committee Meeting": "admin-opp-committee-meeting",
+        "Audit Committee Meeting": "audit-committee",
+        "Board Meeting": "board-meeting",
+    }
     start_urls = [
-        "{}&start={}&end={}".format(
-            base_url,
-            (datetime.now() - timedelta(days=60)).strftime("%Y-%m-%d"),
-            (datetime.now() + timedelta(days=60)).strftime("%Y-%m-%d"),
-        )
+        "https://pbcchicago.com/?feed=eo-events&event-category="
+        + ",".join(meeting_categories.values())
     ]
     custom_settings = {"ROBOTSTXT_OBEY": False}
+    # Same window the calendar request used to cover
+    lookback_days = 60
+    lookahead_days = 60
 
     def parse(self, response):
         """
-        `parse` should always `yield` Meeting items.
-
-        Change the `_parse_title`, `_parse_start`, etc methods to fit your scraping
-        needs.
+        Parse meetings from the iCal feed, then request each event page for its
+        location and documents.
         """
-        meeting_types = [
-            "admin-opp-committee-meeting",
-            "audit-committee",
-            "board-meeting",
-        ]
+        # Compare calendar days, like the old request's date-only bounds, so the
+        # whole first and last day of the window count
+        today = datetime.now().date()
+        min_date = today - timedelta(days=self.lookback_days)
+        max_date = today + timedelta(days=self.lookahead_days)
 
-        data = json.loads(response.text)
-        for item in data:
-            if item.get("category") != [] and item.get("category")[0] in meeting_types:
-                title, dt_time = self._parse_title_time(item["title"])
-                start = self._parse_dt_time(
-                    self._parse_datetime(item["start"]), dt_time
-                )
-                end = self._parse_dt_time(self._parse_datetime(item["end"]), dt_time)
-                if end <= start or end.day != start.day:
-                    end = None
-                meeting = Meeting(
-                    title=title,
-                    description="",
-                    classification=self._parse_classification(item.get("category")[0]),
-                    start=start,
-                    end=end,
-                    time_notes="",
-                    all_day=False,
-                    source=self._parse_source(item),
-                )
-                meeting["status"] = self._get_status(meeting)
-                meeting["id"] = self._get_id(meeting)
+        cal = Calendar.from_ical(response.text)
+        for event in cal.walk("VEVENT"):
+            category = self._parse_category(event)
+            if category is None:
+                continue
+            start = self._parse_dt(event.decoded("DTSTART"))
+            if start is None or not (min_date <= start.date() <= max_date):
+                continue
+            end = self._parse_dt(event.decoded("DTEND")) if "DTEND" in event else None
+            if end is not None and (end <= start or end.date() != start.date()):
+                end = None
+            summary = re.sub(r"\s+", " ", str(event.get("SUMMARY", ""))).strip()
+            source = str(event.get("URL", "")).strip() or response.url
 
-                # Request each relevant event page, including current data in meta attr
-                req = scrapy.Request(
-                    item["url"],
-                    callback=self._parse_event,
-                    dont_filter=True,
-                )
-                req.meta["meeting"] = meeting
-                req.meta["category"] = item["category"]
-                yield req
+            meeting = Meeting(
+                title=self._parse_title(summary),
+                description="",
+                classification=self._parse_classification(category),
+                start=start,
+                end=end,
+                time_notes="",
+                all_day=False,
+                source=source,
+            )
+            meeting["status"] = self._get_status(meeting, text=summary)
+            meeting["id"] = self._get_id(meeting)
 
-    def _parse_title_time(self, title):
-        """Return title with time string removed and time if included"""
-        time_match = re.search(r"\d{1,2}:\d{2}([ apm.]{3,5})?", title)
-        if not time_match:
-            return title, None
-        time_str = time_match.group()
-        title = title.replace(time_str, "").replace("@", "").split(" at ")[0].strip()
-        time_str = time_str.strip().replace(".", "")
-        # Default to PM if not AM/PM not provided
-        if "m" not in time_str:
-            time_str = "{} pm".format(time_str)
-        return title, datetime.strptime(time_str, "%I:%M %p").time()
+            # Request each relevant event page, including current data in meta attr
+            req = scrapy.Request(source, callback=self._parse_event, dont_filter=True)
+            req.meta["meeting"] = meeting
+            req.meta["category"] = [category]
+            yield req
+
+    def _parse_category(self, event):
+        """Return the category slug of the first meeting category on the event"""
+        categories = event.get("CATEGORIES")
+        if categories is None:
+            return None
+        if not isinstance(categories, list):
+            categories = [categories]
+        for cat_prop in categories:
+            for cat in cat_prop.cats:
+                slug = self.meeting_categories.get(str(cat).strip())
+                if slug:
+                    return slug
+        return None
+
+    def _parse_title(self, summary):
+        """Drop the cancellation suffix so the title (and ID) stay stable"""
+        return re.sub(r"\s*[-–]?\s*Cancell?ation Notice\s*$", "", summary).strip()
+
+    def _parse_dt(self, value):
+        """Convert an iCal date-time to a naive datetime in Chicago time.
+        All-day (date-only) entries aren't meetings, so return None for them."""
+        if not isinstance(value, datetime):
+            return None
+        if value.tzinfo is not None:
+            value = value.astimezone(pytz.timezone(self.timezone)).replace(tzinfo=None)
+        return value
 
     def _parse_event(self, response):
         """
@@ -135,14 +156,6 @@ class ChiBuildingsSpider(CityScrapersSpider):
             "address": split_tooltip[1],
         }
 
-    def _parse_dt_time(self, dt, dt_time):
-        if dt_time is None:
-            dt_time = dt.time()
-        return datetime.combine(dt.date(), dt_time)
-
-    def _parse_datetime(self, time_str):
-        return datetime.strptime(time_str, "%Y-%m-%dT%H:%M:%S")
-
     def _parse_links(self, response):
         """Parse documents if available on previous board meeting pages"""
         links = []
@@ -156,9 +169,3 @@ class ChiBuildingsSpider(CityScrapersSpider):
                 }
             )
         return links
-
-    def _parse_source(self, item):
-        """
-        Parse source from base URL and event link
-        """
-        return item["url"]
