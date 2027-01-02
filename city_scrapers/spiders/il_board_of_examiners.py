@@ -55,9 +55,9 @@ class IlBoardOfExaminersSpider(CityScrapersSpider):
     def _parse_start(self, item):
         """Parse start datetime as a naive datetime object."""
         raw_date = (item.css(".minuteDate::text").get() or "").strip()
-        time_str = (item.css(".minuteTime::text").get() or "").strip()
-        if not raw_date or not time_str:
+        if not raw_date:
             return None
+        time_str = (item.css(".minuteTime::text").get() or "").strip() or "12:00 AM"
         date_str = re.sub(r"(?<=\d)[a-z]+", "", raw_date)
         return datetime.strptime(date_str + ":" + time_str, "%B %d, %Y:%I:%M %p")
 

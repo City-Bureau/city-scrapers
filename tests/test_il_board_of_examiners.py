@@ -161,7 +161,7 @@ def test_location_br_newlines_strip_leading_comma():
     }
 
 
-def test_whitespace_only_date_and_time_skipped():
+def test_whitespace_date_skipped_and_missing_time_defaults_to_midnight():
     html = """
     <div class="minutes">
       <div class="minuteDate">   \n\t  </div>
@@ -186,4 +186,5 @@ def test_whitespace_only_date_and_time_skipped():
     sp = IlBoardOfExaminersSpider()
     sp.settings = Settings(values={"CITY_SCRAPERS_ARCHIVE": True})
     items = list(sp.parse(resp))
-    assert items == []
+    assert len(items) == 1
+    assert items[0]["start"] == datetime(2026, 10, 22, 0, 0)
