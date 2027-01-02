@@ -22,6 +22,8 @@ class IlBoardOfExaminersSpider(CityScrapersSpider):
         last_year = datetime.today().replace(year=datetime.today().year - 1)
         for item in response.css(".minutes"):
             start = self._parse_start(item)
+            if not start:
+                continue
             if start < last_year and not self.settings.getbool("CITY_SCRAPERS_ARCHIVE"):
                 continue
             meeting = Meeting(
@@ -52,11 +54,12 @@ class IlBoardOfExaminersSpider(CityScrapersSpider):
 
     def _parse_start(self, item):
         """Parse start datetime as a naive datetime object."""
-        date_str = re.sub(r"(?<=\d)[a-z]+", "", item.css(".minuteDate::text").get())
-        time_str = item.css(".minuteTime::text").get()
-        datetimeObj = ""
-        datetimeObj = datetime.strptime(date_str + ":" + time_str, "%B %d, %Y:%I:%M %p")
-        return datetimeObj
+        raw_date = (item.css(".minuteDate::text").get() or "").strip()
+        time_str = (item.css(".minuteTime::text").get() or "").strip()
+        if not raw_date or not time_str:
+            return None
+        date_str = re.sub(r"(?<=\d)[a-z]+", "", raw_date)
+        return datetime.strptime(date_str + ":" + time_str, "%B %d, %Y:%I:%M %p")
 
     def _parse_end(self, item):
         """Parse end datetime as a naive datetime object. Added by pipeline if None"""
@@ -74,19 +77,23 @@ class IlBoardOfExaminersSpider(CityScrapersSpider):
         """Parse or generate location."""
         addr_list = item.css(".minuteLocation p::text").extract()
         addr_str = " ".join(addr_list).strip()
+        lines = [
+            self.remove_special_chars(line.strip())
+            for line in addr_list
+            if line.strip()
+        ]
         [name, address] = ["", ""]
-        if addr_list:
-            if addr_str[0][0].isdigit():
+        if lines:
+            if addr_str[0].isdigit():
                 name = ""
                 address = re.sub(r"\s(?=,)", "", self.remove_special_chars(addr_str))
             elif "virtual" in addr_str.lower() or "zoom" in addr_str.lower():
                 return {"name": "Virtual meeting via Zoom", "address": ""}
-            elif len(addr_list) == 1:
+            elif len(lines) == 1:
                 return {"name": "See meeting details", "address": ""}
             else:
-                [name, address] = "".join(addr_list).split("\n", 1)
-                name = self.remove_special_chars(name)
-                address = self.remove_special_chars(address)
+                name = lines[0]
+                address = ", ".join(lines[1:])
         return {
             "name": name,
             "address": address,
